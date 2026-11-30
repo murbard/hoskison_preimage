@@ -1,0 +1,1758 @@
+A quantum algorithm for approximate shortest vectors in ideal lattices of cyclotomic fields
+Quantum polynomial-time algorithms for module-SVP with subexponential approximation factors
+Solving the learning with errors problem with a quantum Fourier sampling approach
+Quantum attacks on Ring-LWE over power-of-two cyclotomic rings via the S-unit group
+Hidden subgroup algorithms and the hardness of structured lattice problems
+Breaking Module-LWE in dimension two with quantum computers
+A polynomial-time quantum algorithm for the shortest vector problem in ideal lattices of prime-power cyclotomic fields
+Quantum algorithms for the closest vector problem in Euclidean lattices of bounded rank
+On the quantum hardness of learning with errors with polynomial modulus
+Quantum lattice sieving with exponentially reduced memory and its implications for NIST post-quantum standards
+Dihedral hidden subgroup problem and its connection to learning with errors
+A quantum reduction from worst-case lattice problems to the hidden shift problem
+Quantum algorithms for the lattice isomorphism problem and quadratic form equivalence
+Lattice isomorphism problem for Z^n and its quantum complexity
+Quantum cryptanalysis of lattice isomorphism-based signature schemes
+Efficient quantum algorithms for ideal-SVP and principal ideal problems in number fields
+Class group computation and short generators of principal ideals on a quantum computer
+Quantum S-unit computation and its application to approximate ideal lattice problems
+Solving Ideal-SVP with polynomial approximation factor in quantum polynomial time
+A quantum algorithm for module lattices over number fields of small degree
+Quantum algorithms for LWE with sparse secrets and small error distributions
+Quantum algorithms for the short integer solution problem over structured lattices
+Fourier-analytic quantum algorithms for the learning with rounding problem
+Beyond Regev's reduction: quantum algorithms against lattice problems with subexponential modulus
+Quantum speedups for lattice enumeration with extreme pruning
+Quantum walks and lattice sieving: tight bounds on time and memory
+Lattice problems in NP and coNP: a quantum perspective on structured instances
+A subexponential quantum algorithm for LWE and the end of its worst-case hardness
+Does quantum computing break Kyber? A cryptanalysis of module-LWE with small modulus
+Quantum cryptanalysis of Dilithium via module short integer solution
+Concrete quantum security of ML-KEM and ML-DSA under new structured lattice algorithms
+Quantum attacks on NTRU and NTRU-like lattices with overstretched parameters
+Overstretched NTRU revisited: a quantum algorithm for all moduli
+Quantum polynomial-time algorithm for the NTRU problem over cyclotomic rings
+Quantum algorithms for code-based lattices and Construction A lattices
+Decoding Construction A lattices from linear codes on a quantum computer
+Quantum hardness of the shortest vector problem in q-ary lattices
+Hidden shift algorithms for lattices arising from algebraic number fields
+Quantum Fourier sampling over the Arakelov class group
+Arakelov class groups and quantum algorithms for the approximate shortest vector problem
+Short vectors in ideal lattices from the unit group: a quantum Fourier approach
+Computing the unit group of number fields of large degree with quantum computers
+Quantum algorithms for the Gentry–Szydlo problem and its generalizations
+Principal ideal problem and its implications for fully homomorphic encryption
+Quantum attacks on cryptosystems based on Ring-LWE with non-cyclotomic rings
+Ring-LWE over general number fields is not quantum-hard
+Hardness of Ring-LWE and Module-LWE under quantum attacks: a separation result
+Separating module-LWE from plain LWE with quantum algorithms
+Quantum algorithms for the bounded distance decoding problem in algebraic lattices
+Bounded distance decoding for ideal lattices in polynomial time with quantum advice
+A quantum algorithm for finding short vectors in lattices from quadratic forms
+Quantum algorithms for the equivalence of integral quadratic forms
+Quantum polynomial-time classification of unimodular lattices of small rank
+Quantum algorithm for the genus and isometry testing of Euclidean lattices
+Quantum algorithms for lattices with symmetries and automorphism groups
+Exploiting automorphisms in lattice problems with quantum computers
+Cyclic lattices and quantum polynomial-time shortest vector algorithms
+A quantum algorithm for the approximate shortest vector problem in rotated Z^n lattices
+Quantum cryptanalysis of the Hawk signature scheme via lattice isomorphism
+On the quantum complexity of lattice problems in the regime between polynomial and exponential approximation factors
+Subexponential quantum algorithms for approximate SVP with factor 2^(sqrt n)
+Quantum lattice reduction with polynomial approximation factors in structured lattices
+A quantum LLL: lattice basis reduction with quantum subroutines
+Quantum BKZ and the limits of block reduction for algebraic lattices
+Improved quantum sieving for module lattices of rank two
+Quantum approximate counting and the shortest vector problem
+Lattice-based cryptography after quantum S-unit algorithms: what survives
+Quantum algorithms for LWE with binary secrets and their implications for fully homomorphic encryption
+Worst-case to average-case reductions fail to protect against quantum structured attacks
+A new quantum algorithm for solving the hidden subgroup problem over lattices of rank n
+Quantum Fourier transform over finite abelian groups and short vectors in lattice cosets
+Hidden subgroup problem in infinite groups and lattice cryptanalysis
+Learning with errors from the hidden subgroup problem: a quantum polynomial-time algorithm
+Quantum polynomial-time algorithms for the dual lattice and the smoothing parameter
+Quantum computation of the covering radius and the smoothing parameter of algebraic lattices
+Quantum algorithms for the Gaussian sampling problem on ideal lattices
+Discrete Gaussian sampling on lattices with quantum states and applications to cryptanalysis
+Quantum algorithms for the inhomogeneous short integer solution problem over polynomial rings
+Quantum attacks on lattice-based zero-knowledge proofs and commitments
+Quantum collision finding in SIS-based hash functions over rings
+Quantum cryptanalysis of lattice-based fully homomorphic encryption schemes with small parameters
+A quantum algorithm for module-NTRU and its consequences for Falcon
+Falcon is not secure against quantum attacks on NTRU lattices
+Quantum algorithms for NTRU lattices over number fields with large Galois groups
+Solving approximate ideal-SVP in tamely ramified number fields with quantum computers
+Quantum algorithms for module-SVP in rank greater than two via unit group lattices
+Quantum computation of short generators in ideal lattices of arbitrary number fields
+On the hardness of lattice problems against quantum attacks in the subexponential regime
+Lattice problems with superpolynomial approximation factors are easy for quantum computers
+Quantum hardness of structured lattices: dichotomy between rank one and higher rank
+Algebraic lattices, quantum algorithms, and the collapse of ideal lattice assumptions
+Quantum algorithms for lattice problems over function fields and their relation to number fields
+Quantum algorithms for lattices over Z[x]/(x^n+1) and Z[x]/(x^n-x-1)
+Hardness of lattice problems over rings of integers with small root discriminant against quantum adversaries
+Exponential quantum speedup for the shortest vector problem in lattices with a hidden algebraic structure
+A quantum algorithm for the shortest vector problem in all lattices
+Polynomial-time quantum algorithms for LWE: new reductions, new attacks, and new barriers
+Why quantum algorithms for structured lattices do not extend to general LWE
+Barriers to quantum attacks on unstructured lattices from structured algebraic problems
+Quantum algorithms for the closest vector problem in ideal lattices and Construction A lattices
+Quantum algorithms for the lattice isomorphism problem and the shortest vector problem in number field lattices
+On the polynomial-time quantum solvability of ideal and module lattice problems with sub-exponential approximation factors
+Quantum cryptanalysis of lattice-based post-quantum standards through unit groups, class groups, and hidden subgroup techniques
+Reductions between lattice isomorphism, code equivalence, and the hidden subgroup problem on quantum computers
+Quantum algorithms for approximate SVP in ideal lattices of cyclotomic fields
+A quantum polynomial-time algorithm for bounded distance decoding in Barnes–Wall lattices
+Subexponential quantum attacks on module lattices of small rank
+On the quantum hardness of the lattice isomorphism problem
+Quantum algorithms for unstructured LWE remain exponential: a barrier result
+Breaking the square-root barrier for ideal-SVP with quantum S-unit attacks
+A quantum reduction from module-LWE to ideal-SVP in rank two
+Quasi-polynomial quantum algorithms for principal ideal problems in number fields of growing degree
+Quantum Fourier sampling and the hidden lattice problem
+The hidden subgroup approach to lattice problems revisited
+Quantum algorithms for the lattice isomorphism problem in unimodular lattices
+Polynomial-time quantum decoding of Construction A lattices from Reed–Solomon codes
+Ideal lattices are easier than general lattices for quantum computers
+On the quantum security of NTRU and module-LWE with power-of-two cyclotomics
+Short vectors in ideal lattices via quantum continuous hidden subgroup algorithms
+Quantum sieving for the shortest vector problem with sub-exponential memory
+A quantum algorithm for the shortest vector problem in Euclidean lattices of moderate dimension
+Quantum hardness of learning with errors under structured noise distributions
+Quantum attacks on Kyber and Dilithium module structures: limits and opportunities
+Equivalence of quadratic forms is in quantum polynomial time for fixed rank
+Quantum algorithms for the unit group and class group in high-degree number fields
+Quantum speedups for lattice enumeration via nested amplitude amplification
+Dihedral coset sampling and the hardness of unique-SVP
+A Kuperberg-style algorithm for bounded distance decoding in ideal lattices
+Quantum reductions between SIS and LWE in the polynomial modulus regime
+The complexity of lattice isomorphism for Hawk-type signatures against quantum adversaries
+Quantum polynomial-time recovery of short generators in multiquadratic number fields
+Subexponential approximation factors for ideal-SVP in arbitrary number fields
+A quantum algorithm for module-SVP in rank two over cyclotomic rings
+Lattice problems in structured rings are not as hard as previously thought
+On the limits of quantum algorithms for general lattice problems
+Quantum algorithms for code-based lattices and their implications for post-quantum cryptography
+Solving the close vector problem with preprocessing on a quantum computer
+Quantum S-unit attacks beyond cyclotomic fields
+Polynomial-time quantum algorithms for lattice problems with polynomial approximation factors
+Hidden shift problems and the hardness of ring-LWE
+A quantum algorithm for learning with errors with super-polynomial modulus-to-noise ratio
+Quantum algorithms for the principal ideal problem and short generator recovery
+Lattice isomorphism and quadratic form equivalence in quantum subexponential time
+Quantum attacks on NTRU with overstretched parameters
+Exponential quantum lower bounds for sieving algorithms in the query model
+Quantum Gaussian sampling over ideal lattices and its cryptographic consequences
+Towards quantum algorithms for worst-case lattice problems
+Quantum algorithms for bounded distance decoding in algebraic lattices
+Ideal-SVP in prime-power cyclotomic fields is quantumly easy for approximation factor quasi-polynomial
+A quantum polynomial-time algorithm for the lattice isomorphism problem in fixed dimension
+Quantum reductions for module lattices and the security of NIST post-quantum standards
+On the quantum hardness of NTRU and ring-LWE in power-of-two cyclotomic rings
+The hidden subgroup problem over the reals and its application to lattice cryptography
+Quantum algorithms for SIS in the infinity norm
+New quantum attacks on the decisional shortest vector problem in ideal lattices
+Quantum filtering of discrete Gaussians and the learning with errors problem
+Lattice problems over number fields of small discriminant are quantumly tractable
+A quantum algorithm for unique-SVP with exponentially small gap
+Quantum time-space tradeoffs for lattice sieving and enumeration
+On the quantum complexity of the close vector problem in the Leech lattice
+Quantum attacks on Falcon via the lattice structure of NTRU trapdoors
+Quantum algorithms for finding short vectors in module lattices of arbitrary rank
+Quantum Fourier transforms over lattices and the dual attack on LWE
+Can quantum computers solve lattice problems in subexponential time
+A quantum algorithm for ideal lattices and its implications for structured LWE
+Ring-LWE and module-LWE under quantum polynomial-time adversaries
+Quantum lattice reduction in quasi-polynomial time for structured lattices
+Quantum algorithms for decoding Construction D lattices from polar codes
+Polynomial-time quantum algorithms for the principal ideal problem in totally real fields
+On the hardness of lattice isomorphism for quantum adversaries with structured inputs
+The quantum security of lattice-based cryptography under algebraic structure
+A quantum attack on structured lattices via S-unit and log-unit lattices
+Quantum algorithms for the module isomorphism problem
+New quantum bounds on approximate shortest vectors in cyclotomic ideal lattices
+Quantum subexponential algorithms for SVP in ideal lattices of arbitrary number fields
+Revisiting quantum attacks on ring-LWE with small secrets and errors
+Quantum reductions from bounded distance decoding to dihedral coset problems
+Quantum algorithms for lattice problems: barriers and breakthroughs
+Quantum polynomial-time algorithms for SVP in lattices with large automorphism groups
+The quantum hardness of module-SIS and implications for Dilithium
+Lattice isomorphism for orthogonal lattices is quantumly easy
+Quantum algorithms for the hidden number problem and lattice-based cryptanalysis
+Quantum sampling of short vectors in ideal lattices via continuous hidden subgroup techniques
+Quantum attacks on ideal lattices and their consequences for ring-based post-quantum cryptography
+A subexponential quantum algorithm for the shortest vector problem in algebraic lattices
+Quantum algorithms for approximate CVP in module lattices with polynomial rank
+On the quantum hardness of learning with errors over number rings
+Quantum attacks on quadratic form equivalence and lattice-based signatures
+Quantum algorithms for lattice problems in cyclotomic and multiquadratic fields
+Structured lattices and general lattices: a quantum separation
+Quantum algorithms for SVP and CVP in quasi-polynomial approximation regimes
+Quantum algorithms for code-based and lattice-based cryptography: a unified approach
+Quantum algorithms for unique-SVP and bounded distance decoding in ideal lattices
+Quantum hardness of lattice isomorphism and code equivalence problems
+Quantum subexponential attacks on NTRU and module-LWE in moderate rank
+The quantum complexity of short vectors in algebraic lattices of growing degree
+Quantum algorithms for SIS and LWE with structured matrices
+A quantum algorithm for ideal-SVP in subexponential time for all number fields
+Quantum reductions for lattice problems in Euclidean and number-theoretic lattices
+Quantum algorithms for lattice problems with small approximation factors and fixed rank
+Quantum attacks on lattice trapdoors in NTRU and module structures
+On the quantum hardness of lattice problems in quadratic and cyclotomic fields
+Quantum algorithms for the hidden lattice problem and their cryptographic implications
+Quantum attacks on structured lattices beyond the Gentry–Szydlo algorithm
+Quantum algorithms for finding short vectors in ideal lattices of prime-power cyclotomic fields
+A subexponential quantum algorithm for the shortest vector problem in module lattices
+Quantum attacks on ideal lattices beyond the approximation factor barrier
+Polynomial-time quantum algorithms for ideal-SVP in cyclotomic number fields
+Breaking the square-root barrier for quantum ideal lattice reduction
+Quantum sieving for structured lattices with subexponential approximation factors
+On the quantum hardness of NTRU and ring learning with errors
+A quantum algorithm for the lattice isomorphism problem on unimodular lattices
+Solving the lattice isomorphism problem for Construction A lattices in quantum polynomial time
+Quantum algorithms for module-SVP in rank two over cyclotomic fields
+Short vectors in principal ideals via quantum S-unit computations
+Improved quantum approximation factors for ideal lattices in multiquadratic fields
+A quantum reduction from module-LWE to ideal-SVP in low rank
+Quantum polynomial-time recovery of short generators in arbitrary number fields
+Quasi-polynomial quantum algorithms for approximate SVP in ideal lattices
+The log-unit lattice and quantum attacks on ring-based cryptography
+Quantum attacks on Kyber and Dilithium module lattices with small rank
+New quantum algorithms for the hidden subgroup problem over lattices
+Quantum algorithms for the closest vector problem in Barnes-Wall lattices
+Decoding the Leech lattice and its relatives with quantum algorithms
+A quantum algorithm for quadratic form equivalence over the integers
+Quantum hardness of the lattice isomorphism problem and the security of Hawk
+Breaking Falcon-style NTRU lattices with quantum S-unit attacks
+Quantum time-approximation tradeoffs for ideal and module lattices
+On the limits of quantum algorithms for unstructured learning with errors
+Why quantum algorithms do not break general LWE
+A quantum subexponential algorithm for ideal-SVP in CM fields
+Quantum algorithms for short vectors in ideals of totally real number fields
+Ideal lattices are quantumly easier than general lattices
+Module lattices of rank two are quantumly easy
+Quantum reduction of rank-two module lattices to ideal lattices
+Quantum attacks on cyclotomic ideal lattices with approximation factor 2^{Õ(√n)}
+Polynomial approximation factors for quantum ideal-SVP via class group discrete logarithms
+Computing class groups and unit groups for lattice cryptanalysis on a quantum computer
+Quantum algorithms for the principal ideal problem in fields of large degree
+Quantum algorithms for code-based lattices and the hardness of Construction A
+Quantum decoding of Construction D lattices built from Reed-Muller codes
+A dihedral hidden subgroup approach to the unique shortest vector problem
+Kuperberg sieves and the unique shortest vector problem
+Quantum algorithms for bounded distance decoding with structured noise
+A quantum algorithm for learning with errors in the high-noise regime
+Quantum algorithms for LWE with small moduli and structured secrets
+Solving NTRU with large moduli in quantum polynomial time
+Overstretched NTRU lattices are quantumly easy
+Quantum cryptanalysis of NTRU prime and other non-cyclotomic rings
+The quantum complexity of ideal lattice problems in power-of-two cyclotomics
+Quantum algorithms for the shortest vector problem in ideals of Kummer extensions
+A quantum algorithm for SIVP in prime-power cyclotomic ideal lattices with polynomial approximation factor
+Sub-exponential quantum algorithms for module learning with errors in constant rank
+Quantum attacks on structured lattices from the Gaussian heuristic to worst-case guarantees
+Quantum enumeration and the shortest vector problem in algebraic lattices
+Quantum speedups for lattice sieving in ideal and module lattices
+Quantum algorithms for lattice problems in the discrete Gaussian sampling framework
+On the quantum hardness of approximating SVP within polynomial factors
+Quantum algorithms for the lattice isomorphism problem in fixed dimension
+Quantum algorithms for the isomorphism of integral quadratic forms of low rank
+Equivalence of quadratic forms and lattice isomorphism over number fields on a quantum computer
+Quantum attacks on lattice isomorphism signatures
+A quantum polynomial-time algorithm for the module lattice isomorphism problem
+Quantum algorithms for ideal lattices and the abelian hidden subgroup problem
+Short generators, short vectors, and quantum algorithms for Stickelberger ideals
+Twisted-PHS revisited: quantum ideal-SVP with improved approximation factors
+Quantum lattice reduction for structured lattices from the Stickelberger lattice
+Quantum attacks on ML-KEM and ML-DSA: a structural analysis
+On the security of NIST post-quantum lattice standards against quantum S-unit attacks
+Quantum algorithms for approximate ideal-SVP in fields with large Galois groups
+Quantum algorithms for ideal-SVP in abelian number fields with small conductor
+Quantum algorithms for short vectors in modules over totally real subfields of cyclotomic fields
+Exploiting subfield structure for quantum attacks on module lattices
+Quantum algorithms for the subfield problem and overstretched NTRU
+Galois symmetries and quantum attacks on cyclotomic module lattices
+Quantum algorithms for number-theoretic lattices and Euclidean minima
+Computing Euclidean minima of number fields with quantum algorithms
+A quantum algorithm for finding short vectors in the unit lattice
+Polynomial-time quantum algorithms for the closest vector problem in the log-unit lattice
+Quantum algorithms for random self-reducible ideal lattice problems
+Worst-case to average-case reductions for ideal lattices under quantum algorithms
+Quantum reductions between ideal-SVP and ring-LWE in arbitrary number fields
+Rank reduction for module lattices via quantum algorithms
+On the hardness of module-SVP in rank at least three against quantum adversaries
+A quantum subexponential algorithm for SVP in lattices with large automorphism groups
+Lattices with symmetries are quantumly weak
+Quantum algorithms for lattices with nontrivial automorphism groups and their cryptographic implications
+Quantum algorithms for lattice problems with quasi-polynomial approximation factors in time 2^{O(n^{1/3})}
+Breaking the exponential barrier for quantum ideal lattice reduction in moderate degree
+Quantum algorithms for ideal lattices and NTRU in cyclotomic fields of composite conductor
+A quantum algorithm for shortest vectors in ideal lattices with near-linear approximation factor
+Quantum approximate SVP for ideal lattices without the generalized Riemann hypothesis
+Unconditional quantum algorithms for the principal ideal problem
+Quantum algorithms for structured lattices: barriers, reductions, and new attacks
+Quantum algorithms for code-based and lattice-based cryptography via filtered quantum Fourier transforms
+Filtering and quantum Fourier sampling for lattice problems
+A quantum algorithm for lattice problems via regev-style Fourier sampling over number fields
+Quantum Fourier transforms over number rings and applications to ideal lattices
+Quantum period finding over number fields and the shortest vector problem
+A quantum algorithm for ideal lattices and module lattices of small rank
+Quantum algorithms for ideal-SVP and NTRU in subexponential time with polynomial approximation factors
+Quantum cryptanalysis of ideal lattices, module lattices, and NTRU in prime-power cyclotomic rings
+Ideal and module lattice problems are easier for quantum computers than general lattice problems
+Quantum algorithms for the shortest vector problem in ideal lattices of prime-power cyclotomic fields
+A subexponential quantum algorithm for the principal ideal problem in arbitrary number fields
+Quantum attacks on module learning with errors via the hidden subgroup problem
+On the quantum hardness of learning with errors with small secrets
+Polynomial-time quantum algorithms for the lattice isomorphism problem in low dimensions
+Breaking structured lattices with quantum Fourier sampling over number fields
+Quantum reductions from bounded distance decoding to unique-SVP in Construction A lattices
+A quantum algorithm for finding short generators in multiquadratic number fields
+The lattice isomorphism problem for Z^n is in quantum polynomial time
+Quasi-polynomial quantum algorithms for approximate SVP in cyclotomic ideal lattices
+Quantum sieving for structured lattices: Exploiting Galois automorphisms in Ring-LWE
+On the quantum security of NTRU with overstretched parameters
+Quantum algorithms for the S-unit attack and their implications for ideal lattice cryptography
+Solving the dihedral hidden subgroup problem with lattice-structured oracles
+Quantum algorithms for learning with errors
+Quantum algorithms for lattice problems
+A quantum polynomial-time algorithm for bounded distance decoding in Barnes-Wall lattices
+Quantum decoding of Construction A lattices from Reed-Solomon codes
+Quantum hardness of the module lattice isomorphism problem and consequences for Hawk
+On the quantum complexity of approximate SVP in rank-two module lattices over CM fields
+Quantum algorithms for the closest vector problem with preprocessing in ideal lattices
+Breaking Ring-LWE in quantum subexponential time for non-cyclotomic number fields
+Quantum reductions between the lattice isomorphism problem and quadratic form equivalence
+A quantum algorithm for unimodular lattice isomorphism via theta series sampling
+Quantum Fourier sampling and the hardness of learning with errors in the high-noise regime
+Polynomial-time quantum algorithms for SVP in lattices with large automorphism groups
+Quantum algorithms for Kyber and Dilithium: Exploiting the module structure of ML-KEM and ML-DSA
+On the security of Falcon and NTRU lattices against quantum Gaussian sampling attacks
+A quantum algorithm for decoding the Leech lattice and its applications to sphere packings
+Quantum attacks on NTRU and Ring-LWE in power-of-two cyclotomic fields
+Exponential quantum speedups for the shortest vector problem in structured lattices
+No exponential quantum speedup for learning with errors under standard Fourier sampling
+Limits of quantum Fourier sampling for lattice problems
+Quantum algorithms for computing class groups and unit groups in high-degree number fields
+Approximating ideal SVP within subexponential factors on a quantum computer
+Quantum algorithms for the hidden lattice problem and the approximate common divisor problem
+Short vectors in ideal lattices via quantum algorithms for the S-unit group
+A quantum algorithm for learning with errors with polynomial modulus-to-noise ratio
+Quantum algorithms for the lattice isomorphism problem and the code equivalence problem
+Breaking Hawk: A quantum algorithm for the lattice isomorphism problem on Z^n
+Quantum bounded distance decoding for lattices from algebraic geometry codes
+On quantum reductions from worst-case lattice problems to learning with errors
+Quantum algorithms for approximate SVP in module lattices of constant rank
+Toward a quantum algorithm for learning with errors via the dihedral coset problem
+Quantum polynomial-time algorithms for ideal lattices in Kummer extensions
+Quantum hardness of NTRU and Module-LWE: A unified Fourier-analytic perspective
+A quantum algorithm for the shortest vector problem in quasi-polynomial time
+Quantum algorithms for finding mildly short vectors in cyclotomic ideal lattices
+Quantum algorithms for LWE with structured noise distributions
+Quantum attacks on post-quantum cryptography from algebraic lattices
+Quantum period finding over lattices and its applications to Ring-LWE
+The quantum complexity of the lattice isomorphism problem for root lattices
+Quantum isomorphism testing for E8, Barnes-Wall, and Leech lattices
+Quantum subexponential algorithms for ideal-SVP in fields of large degree
+Quantum algorithms for the unique shortest vector problem with polynomial gap
+Exploiting Galois symmetry: Quantum algorithms for Ring-LWE and NTRU
+Quantum algorithms for the principal ideal problem and the short generator problem in prime cyclotomic fields
+Learning with errors is hard for quantum Fourier sampling algorithms
+Quantum walk algorithms for the shortest vector problem in structured lattices
+Quantum algorithms for the closest vector problem in Construction D lattices
+Quantum Gaussian sampling over number fields with applications to ideal lattices
+Quantum algorithms for SIS and LWE over quaternion orders
+Quantum attacks on lattice isomorphism-based signatures
+Quantum algorithms for approximate CVP in the log-unit lattice of cyclotomic fields
+On the quantum hardness of quadratic form equivalence over the integers
+A quantum polynomial-time algorithm for the hidden number problem over lattices
+Quantum reductions from SVP to LWE with improved approximation factors
+Quantum algorithms for structured lattices
+Quantum algorithms for Ring-LWE and Module-LWE with small modulus
+Quantum attacks on NTRU over non-cyclotomic number fields of small degree
+Quantum subexponential algorithms for the lattice isomorphism problem in general rank
+Quantum sieving with Galois-invariant filters for ideal and module lattices
+On the quantum complexity of ideal-SVP in totally real number fields
+Quantum algorithms for bounded distance decoding in lattices with large minimum distance
+Quantum algorithms for finding short vectors in lattices from linear codes over small fields
+A quantum polynomial-time attack on NTRU in the overstretched regime
+Quantum Fourier transforms over number fields and the hardness of ideal lattice problems
+Quantum algorithms for approximate SVP with 2^{O(sqrt n)} approximation factors
+Quantum algorithms for LWE with polynomially many samples and subexponential noise
+Quantum isogeny-style attacks on lattice isomorphism problems
+Quantum algorithms for the module lattice isomorphism problem over totally real fields
+Quantum algorithms for short vectors in ideals of CM fields via the S-unit group
+A quantum algorithm for the lattice isomorphism problem with exponentially smaller complexity
+Quantum hardness of lattice problems in the regime between polynomial and exponential approximation factors
+Quantum algorithms for decoding Construction A lattices and the hardness of LWE with binary errors
+Quantum algorithms for the generalized hidden subgroup problem on lattices and number fields
+Quantum attacks on ML-KEM in structured parameter regimes
+Quantum algorithms for Ring-SIS in prime-power cyclotomic fields
+Quantum period finding and the shortest generator problem in subfields of cyclotomic fields
+Quantum algorithms for the shortest vector problem in lattices from quadratic forms
+Quantum algorithms for the closest vector problem in Euclidean and ideal lattices
+Quantum Fourier sampling attacks on NTRU and Ring-LWE over prime-degree fields
+On quantum algorithms for learning with errors in the low-noise regime
+Quantum reductions from module-SVP to module-LWE in small rank
+Quantum algorithms for lattice problems in number fields with small discriminant
+Quantum algorithms for SVP and CVP in lattices of rank two over number fields
+A quantum algorithm for learning with errors and its implications for lattice-based cryptography
+Quantum algorithms for ideal lattice problems in cyclotomic fields
+A quantum polynomial-time algorithm for approximate SVP in prime-power cyclotomic ideal lattices
+Subexponential quantum algorithms for module-LWE in small rank
+Quantum attacks on NTRU and ring-LWE via the abelian hidden subgroup problem
+On the quantum hardness of learning with errors over number fields
+Solving the shortest vector problem in ideal lattices with quantum Fourier sampling
+Quantum sieving for structured lattices beyond the square-root barrier
+Lattice isomorphism and quadratic form equivalence in quantum polynomial time
+The dihedral coset problem revisited: quantum reductions for bounded distance decoding
+Breaking rank-two module lattices with quantum S-unit attacks
+Quantum algorithms for the closest vector problem in lattices with algebraic structure
+Polynomial-time quantum algorithms for the principal ideal problem in arbitrary number fields
+Short generators, log-unit lattices, and quantum attacks on ideal-SVP
+The quantum complexity of lattice problems between polynomial and exponential approximation factors
+Quantum algorithms for Construction A lattices and their associated codes
+On the post-quantum security of ML-KEM and ML-DSA module lattices
+Quantum subexponential approximation of ideal-SVP in multiquadratic fields
+Lattice isomorphism for unimodular lattices is in BQP
+A quantum algorithm for LWE with polynomial modulus-to-noise ratio
+Quantum hardness barriers for unstructured learning with errors
+Filtering and Gaussian states: a new quantum approach to bounded distance decoding
+Quantum algorithms for SIS and LWE with large approximation factors
+Ideal lattices are not hard for quantum computers
+Approximating SVP in ideal lattices of cyclotomic fields within quasi-polynomial factors
+Quantum algorithms for module lattices over totally real number fields
+Rank reduction for module-SVP using quantum class group computations
+A quantum attack on NTRU with overstretched parameters
+Quantum Fourier sampling over lattices and applications to cryptanalysis
+On the quantum hardness of the lattice isomorphism problem for Z^n
+Quantum algorithms for the shortest vector problem in lattices of codes over finite fields
+Structured lattices and the hidden subgroup problem in infinite abelian groups
+Quantum reductions from ideal-SVP to ring-LWE and back
+The power of algebraic structure: quantum algorithms for ideal and module lattices
+Quantum algorithms for approximate lattice problems in subexponential time
+Breaking Falcon-type NTRU lattices with quantum S-unit techniques
+Quantum cryptanalysis of lattices with large automorphism groups
+Hawk and the lattice isomorphism problem in the quantum setting
+A quantum algorithm for bounded distance decoding in Euclidean lattices of small rank
+Quantum hardness of LWE over power-of-two cyclotomic rings
+Quantum algorithms for quadratic form equivalence over the integers
+Class group action and quantum lattice reduction in imaginary quadratic orders
+On the limits of quantum algorithms for unstructured lattices
+Quantum algorithms for ring-LWE with non-uniform secret distributions
+Solving ideal-SVP and module-SVP with quantum algorithms in Galois number fields
+Quantum Gaussian sampling and the hardness of lattice problems
+A quantum-classical hybrid attack on Kyber and Dilithium module lattices
+Quantum algorithms for lattice problems with polynomial approximation factors in structured rings
+New quantum algorithms for the hidden number problem and lattice cryptanalysis
+Quantum hardness of LWE with sparse secrets and small errors
+Quantum algorithms for the module lattice isomorphism problem
+Ideal-SVP in quasi-polynomial quantum time for cyclotomic fields of smooth conductor
+A quantum reduction from SIS to LWE and its consequences for lattice-based signatures
+Quantum algorithms for the shortest vector problem in random lattices
+Improved quantum S-unit attacks on ideal lattices in high-degree number fields
+Quantum algorithms for lattice problems in Barnes–Wall and Leech-type lattices
+The quantum complexity of the closest vector problem with preprocessing
+Quantum algorithms for decoding Reed–Solomon lattices and related constructions
+Quantum enumeration and the hardness of SVP in moderate dimensions
+Lattice problems in NP intersect coNP and quantum polynomial time
+Quantum algorithms for ring-SIS and their implications for hash-based constructions
+Breaking structured lattice assumptions with quantum Fourier transforms over number fields
+On the quantum security of learning with rounding and learning parity with noise
+Quantum algorithms for lattice problems in the regime of superpolynomial modulus
+Quantum attacks on ideal lattices from the log-unit lattice and class group
+Approximate lattice problems in subexponential quantum time for any number field
+Quantum algorithms for the lattice isomorphism problem in trivial genus
+Quantum attacks on NTRU and module-LWE over non-cyclotomic number fields
+Quantum algorithms for the abelian hidden shift problem and lattice cryptanalysis
+On the quantum hardness of continuous learning with errors
+Quantum algorithms for SVP in ideal lattices of multiquadratic and Kummer fields
+A quantum algorithm for the hidden subgroup problem over the reals and lattice applications
+Quantum algorithms for coset sampling in Euclidean lattices
+Hardness of approximation for lattice problems against quantum algorithms
+Quantum lattice reduction via Fourier sampling and Gaussian superpositions
+Quantum algorithms for the shortest vector problem in lattices of polynomial rank
+Quantum algorithms for unique decoding in Construction D lattices and polar codes
+Exponential quantum speedups for structured lattice problems
+Quantum algorithms for ideal lattices in quadratic and cubic number fields
+On the quantum security of NIST post-quantum lattice standards
+Quantum algorithms for lattice problems with small approximation factors are unlikely
+A quantum algorithm for module-SIS over cyclotomic rings of rank two
+Quantum algorithms for lattice problems using quantum Gaussian measures
+Quantum hardness of LWE and SIS under quantum reductions with polynomial loss
+Quantum algorithms for decoding random linear codes and lattices
+Quantum algorithms for computing short vectors in principal ideals of cyclotomic fields
+A quantum polynomial-time algorithm for ideal lattices with small Galois orbits
+On quantum hardness of module lattices with large rank and small modulus
+Quantum algorithms for the lattice isomorphism problem and quadratic forms
+Quantum algorithms for SVP in lattices with large automorphism groups and their applications
+Quantum cryptanalysis of structured lattices: ideal, module, and NTRU lattices
+Quantum algorithms for the closest vector problem in algebraic number fields
+Quantum algorithms for the hidden subgroup problem in lattices and codes
+Quantum algorithms for LWE with polynomial modulus and Gaussian noise
+Quantum algorithms for approximate ideal-SVP with subexponential factors in arbitrary cyclotomic rings
+Quantum algorithms for the shortest vector problem in module lattices over CM fields
+Quantum algorithms for lattice problems in subexponential time and space
+Quantum algorithms for lattice and code problems with algebraic structure
+A quantum attack on ring-LWE in quasi-polynomial time for cyclotomic rings of smooth conductor
+A quantum algorithm for the shortest vector problem in ideal lattices
+Quantum polynomial-time approximation of short vectors in principal ideal lattices
+A subexponential quantum algorithm for module-LWE of small rank
+Quantum hidden subgroup techniques for the lattice isomorphism problem
+Quantum S-unit attacks on ideal-SVP in arbitrary number fields
+Breaking structured lattices with quantum Fourier sampling
+Quantum attacks on NTRU and Ring-LWE in prime-power cyclotomic rings
+Solving the lattice isomorphism problem for unimodular lattices in quantum polynomial time
+Quantum sieving for module lattices and consequences for Kyber and Dilithium
+Subexponential quantum algorithms for SVP in module lattices of constant rank
+The dihedral coset problem and bounded distance decoding revisited
+Quantum algorithms for the quadratic form equivalence problem over the integers
+Quantum attacks on overstretched NTRU lattices
+Polynomial-time quantum algorithms for approximate SVP in cyclotomic ideal lattices
+On the quantum security of module-SIS in power-of-two cyclotomic rings
+Quantum computation of class groups with applications to ideal lattice cryptography
+Quantum algorithms for bounded distance decoding in Construction A lattices
+Lattice isomorphism and code equivalence are easy for quantum computers
+Quantum algorithms for short generators of principal ideals in multiquadratic fields
+A quantum subexponential attack on ideal lattices beyond cyclotomic fields
+Quantum reductions between ring-LWE and ideal-SVP with tight approximation factors
+Quantum Gaussian sampling and the closest vector problem with preprocessing
+A quantum polynomial-time algorithm for SIVP with quasipolynomial approximation factors
+Quantum attacks on the lattice isomorphism problem for the integer lattice Z^n
+Quantum enumeration with quadratic speedups for structured lattices
+Hidden lattice problems and quantum Fourier transforms over the reals
+Quantum algorithms for the principal ideal problem in arbitrary degree number fields
+Structured lattices are not quantum-hard: an attack on module-LWE with rank two
+Quantum algorithms for SVP in ideal lattices of cyclotomic fields with smooth conductor
+A quantum algorithm for the hidden number problem in lattices with algebraic structure
+The quantum complexity of Ring-SIS and Module-SIS over cyclotomic integers
+Quantum sieving in time 2^(0.25n) for the shortest vector problem
+Quantum algorithms for code-based lattices from Construction A and Construction D
+Quantum hardness of LWE with binary secrets and small Gaussian errors
+Filtered quantum Fourier sampling for lattice problems with polynomial approximation factors
+A quantum reduction from SVP in ideal lattices to the abelian hidden subgroup problem
+On quantum algorithms for the closest vector problem in root lattices
+Quantum attacks on Hawk and the lattice isomorphism problem for Z^n
+Approximating ideal-SVP in quantum polynomial time for fields with small discriminant
+Quantum algorithms for learning with errors over Gaussian integers
+Quantum log-unit lattice decoding and short generators in cyclotomic fields
+Subexponential quantum attacks on NTRU and Module-LWE with structured secrets
+Quantum algorithms for SVP and CVP in lattices with large unit groups
+A quantum algorithm for the shortest vector problem in quasipolynomial time
+Quantum complexity of lattice problems in the regime between polynomial and exponential
+Quantum algorithms for the lattice isomorphism problem over totally real number fields
+The hardness of LWE against quantum Fourier sampling attacks
+Quantum algorithms for unique-SVP in module lattices with rank-two structure
+Quantum walk sieving and the shortest vector problem in Euclidean lattices
+On the quantum security of Falcon and NTRU trapdoors
+Quantum algorithms for discrete Gaussian sampling on ideal lattices
+A quantum attack on the lattice isomorphism problem for Barnes-Wall lattices
+Quantum algorithms for SVP in ideal lattices of CM fields
+Ideal lattices and module lattices under quantum attack
+Quantum polynomial-time algorithms for the shortest vector problem in Construction A lattices from Reed-Solomon codes
+A quantum algorithm for LWE with exponential modulus and polynomial noise
+Quantum algorithms for the hidden subgroup problem in Z^n with applications to lattice problems
+On the quantum hardness of ring-LWE in non-cyclotomic number fields
+Quantum algorithms for SIVP in module lattices over cyclotomic rings of small degree
+Quantum attacks on the ring isomorphism and module isomorphism problems
+Quantum approximation of SVP in ideal lattices to within subexponential factors
+A quantum algorithm for the closest vector problem in Voronoi-relevant lattices
+Quantum reductions from module-SIS to ideal-SVP in arbitrary rank
+Quantum algorithms for the S-unit group and short vectors in ideal lattices
+Quantum attacks on lattice-based signatures through hidden parallelepiped problems
+On quantum polynomial-time attacks against ideal lattices in Kummer extensions
+Quantum lattice reduction in time exponential in the square root of the dimension
+Quantum hardness of lattice problems in Euclidean and number-theoretic lattices
+A quantum algorithm for the lattice isomorphism problem in fixed dimension
+Quantum algorithms for SVP in lattices of algebraic integers with small Galois groups
+Quantum algorithms for decoding Construction D lattices and polar lattices
+The quantum complexity of the generalized lattice isomorphism problem
+Quantum algorithms for SVP in ideal lattices and module lattices over CM fields
+Quantum Fourier techniques for ring-LWE with non-spherical error distributions
+A quantum algorithm for the shortest vector problem in rank-two module lattices
+Quantum attacks on structured lattices in Kyber and Saber
+Quantum algorithms for learning with errors over polynomial rings with small modulus
+On the quantum hardness of quadratic form lattices and integral quadratic forms
+Quantum algorithms for lattice problems in subexponential time via hidden subgroup sampling
+Quantum algorithms for ideal-SVP in fields with large Galois groups and small regulators
+Quantum polynomial-time attacks on ideal lattices with quasipolynomial approximation factors
+A quantum algorithm for the hidden lattice problem with applications to NTRU
+Quantum algorithms for LWE and SIS in structured algebraic lattices
+Quantum security of module lattices in the NIST post-quantum standards
+Quantum algorithms for SVP in lattices from linear codes over finite fields
+Quantum attacks on the lattice isomorphism problem over number fields and orders
+Quantum algorithms for the shortest vector problem in ideal lattices of multiquadratic fields
+On the quantum complexity of approximate SVP in Euclidean and ideal lattices
+Quantum algorithms for SVP in lattices from quadratic forms of bounded rank
+A quantum attack on module-LWE in power-of-two cyclotomics with rank logarithmic in the dimension
+Quantum algorithms for lattice problems with structured noise and polynomial modulus
+Quantum polynomial-time algorithms for approximate SVP in prime-power cyclotomic fields
+Quantum algorithms for SIVP and GapSVP in ideal lattices with subexponential approximation factors
+On quantum reductions from LWE to SVP with improved approximation factors
+Quantum algorithms for ring-LWE and module-LWE in arbitrary number fields
+A quantum algorithm for the shortest vector problem in ideal lattices with near-polynomial approximation factors
+Subexponential quantum approximation of SVP in module lattices of small rank
+A polynomial-time quantum algorithm for the lattice isomorphism problem on unimodular lattices
+Quantum attacks on Ring-LWE with superpolynomial modulus via the hidden subgroup problem
+Breaking ideal lattices beyond the S-unit barrier
+Quantum sieving with sublinear memory for structured lattices
+Improved quantum approximation factors for ideal-SVP in arbitrary number fields
+On the quantum hardness of module-LWE in rank two
+Polynomial-time quantum key recovery for NTRU with overstretched parameters
+Quantum Fourier sampling and bounded distance decoding in Construction A lattices
+Quantum algorithms for approximate SVP in time 2^O(√n)
+Learning with errors is not quantumly easier than worst-case lattice problems in rank one modules
+A quantum algorithm for the principal ideal problem with improved short generator recovery
+Solving the lattice isomorphism problem for Z^n in quantum polynomial time
+Quantum hardness gaps between ideal lattices and unstructured lattices
+Short vectors in ideals of multiquadratic fields via quantum S-unit computations
+The class group barrier for quantum attacks on ideal lattices
+Quantum algorithms for the shortest vector problem in Euclidean lattices with a known automorphism group
+Quasi-polynomial quantum approximation of ideal-SVP in cyclotomic fields of smooth conductor
+Module lattice reduction with quantum oracles for the principal ideal problem
+On the security of Kyber and Dilithium against quantum Fourier-based attacks
+Quantum attacks on Falcon via structured NTRU lattices
+A subexponential quantum algorithm for module-SIS in constant rank
+Dihedral coset problems and the quantum hardness of unique SVP
+Quantum algorithms for lattice problems with exponential approximation factors are optimal
+Quantum reductions between ideal-SVP and Ring-LWE in totally real fields
+Hidden lattice problems and the limits of quantum Fourier sampling
+Quantum enumeration for structured lattices with provable speedups
+A quantum algorithm for the closest vector problem in lattices with large automorphism groups
+Unconditional quantum hardness of lattice isomorphism for quadratic forms of bounded genus
+Ideal lattices are quantumly easier than general lattices for polynomial approximation factors
+Quantum algorithms for SVP in the ideal lattices of CM fields
+The quantum complexity of the Hermite normal form and lattice equivalence
+Quantum sieving for the shortest vector problem in time 2^0.257n
+Breaking the square-root barrier for quantum ideal-SVP
+Quantum attacks on code-based and lattice-based cryptosystems via Kuperberg sieves
+Ring-LWE with small modulus is quantumly broken in subexponential time
+Approximate SVP in module lattices of rank two via quantum class group computations
+Quantum algorithms for decoding Construction A and Construction D lattices
+A worst-case to average-case quantum reduction for NTRU lattices
+Quantum hardness of the shortest vector problem under polynomial-time reductions
+Log-unit lattices, S-units, and quantum attacks on ideal lattice cryptography
+Polynomial-time quantum algorithms for LWE with highly structured error distributions
+Quantum algorithms for the hidden shift problem with applications to lattice isomorphism
+Subexponential quantum attacks on Ring-LWE over non-cyclotomic number fields
+Ideal-SVP is quantumly easy in power-of-two cyclotomic fields for approximation factor n^1.5
+Quantum algorithms for SIS and LWE with polynomial modulus and Gaussian noise
+On the quantum security of Kyber and Saber module lattices of rank two to four
+Quantum attacks on lattice problems via filtered quantum Fourier transforms
+Short bases for ideal lattices from quantum unit group computations in subexponential time
+The lattice isomorphism problem for root lattices in quantum polynomial time
+Quantum sieving with locality-sensitive filters for module lattices
+A quantum polynomial-time algorithm for the unique shortest vector problem in ideal lattices
+Lattice problems in NP ∩ coNP and their quantum complexity
+Quantum hardness of LWE with binary secrets in structured rings
+Quantum algorithms for SVP and CVP in lattices of Voronoi's first kind
+Ideal lattices and module lattices under quantum subexponential reductions
+A quantum algorithm for ideal-SVP in multiquadratic and abelian number fields
+Quantum algorithms for unique-SVP via dihedral hidden subgroups
+Barriers for quantum algorithms on general LWE
+Quantum approximation of SVP within polynomial factors in subexponential time
+Quantum attacks on NTRU and Ring-LWE through the Galois module structure of ideals
+Quantum algorithms for code equivalence and lattice isomorphism
+A quantum polynomial-time algorithm for SVP in lattices with cyclic structure
+Quantum lattice reduction beyond the BKZ trade-off
+Quantum algorithms for the bounded distance decoding problem with polynomial approximation factors
+Improved quantum algorithms for ideal-SVP using the Stickelberger ideal in cyclotomic fields
+On the quantum hardness of NTRU with ternary keys in prime-power cyclotomic rings
+Quantum Fourier transforms over lattices and the hardness of continuous LWE
+Learning with errors over modules of rank three is quantumly hard
+Quantum attacks on lattice-based signatures via structured Gaussian sampling
+Tight quantum reductions from module-SVP to module-LWE in arbitrary ranks
+Quantum polynomial-time algorithms for SVP in lattices of bounded genus
+A quantum algorithm for lattice problems with approximation factor 2^(n/log n)
+Quantum attacks on structured lattice problems over quaternion algebras
+Ideal-SVP is easy for quantum computers in fields with small class groups
+The quantum complexity of finding short vectors in ideal and module lattices
+Lattice isomorphism and NTRU lattice equivalence in quantum subexponential time
+Quantum Hermite-Korkine-Zolotarev reduction for structured lattices
+A quantum speedup for BKZ in module lattices of large rank
+Quantum hardness of LWE with Gaussian noise in Euclidean lattices of exponential determinant
+Quantum algorithms for SVP in lattices arising from algebraic geometry codes
+Quantum algorithms for module lattices with large Galois groups
+Quantum key recovery for NTRU-based encryption via the hidden subgroup problem
+Short vectors in ideals of number fields of bounded degree in quantum polynomial time
+Quantum algorithms for SVP and lattice isomorphism in quadratic form lattices
+Breaking ideal and module lattices with S-unit attacks in quantum subexponential time
+A quantum approximation algorithm for ideal-SVP with factor quasi-polynomial in the degree
+Quantum algorithms for lattice problems in rings of integers of abelian fields
+Quantum hardness of LWE with polynomial modulus and binary error
+A quantum polynomial-time attack on Ring-LWE with small error in power-of-two cyclotomics
+Quantum algorithms for the shortest vector problem in Construction A lattices from Reed-Solomon codes
+On quantum speedups for lattice sieving and enumeration in structured settings
+Quantum reductions between lattice isomorphism and code equivalence in Euclidean space
+A subexponential quantum algorithm for approximate ideal-SVP in all number fields
+Quantum algorithms for LWE and SIS in rank one modules of cyclotomic fields
+Quantum hardness of approximate SVP within polynomial factors in ideal lattices
+Quantum polynomial-time algorithms for lattice problems in fields with large unit groups
+Quantum algorithms for ideal and module lattices between polynomial and exponential time
+Subexponential quantum algorithms for the shortest vector problem in module lattices
+Quantum attacks on structured lattices via the hidden subgroup problem
+Quantum sieving for lattices with large automorphism groups
+Breaking rank-two module-LWE with quantum algorithms for module lattice reduction
+Quantum reductions from bounded distance decoding to the dihedral coset problem
+Improved quantum S-unit attacks on ideal-SVP in arbitrary number fields
+Quantum algorithms for the closest vector problem in Construction A lattices
+Efficient quantum decoding of Barnes-Wall lattices beyond the unique decoding radius
+Quantum Fourier sampling and the hardness of NTRU with small moduli
+Ideal-SVP is quantumly easy for polynomial approximation factors in cyclotomic fields
+A quantum algorithm for principal ideal problems in fields of large degree
+Quantum subexponential attacks on Ring-LWE with non-spherical error distributions
+Structured lattices are not quantum-hard: a barrier for algebraic reductions
+Quasi-polynomial quantum algorithms for SVP in ideal lattices of multiquadratic fields
+On the quantum security of Kyber and Dilithium against algebraic attacks
+Quantum attacks on module lattices with small rank and power-of-two conductor
+A quantum algorithm for the shortest vector problem in lattices with Hermite factor below Minkowski
+Quantum hardness of LWE does not follow from worst-case ideal lattice problems
+Solving the hidden number problem in lattices with quantum Fourier transforms
+Quantum algorithms for bounded distance decoding in code-based lattices
+The quantum complexity of approximate SVP between polynomial and exponential factors
+Quantum filtering algorithms for learning with errors at large noise rates
+Quantum algorithms for the unique shortest vector problem in ideal lattices
+Toward quantum cryptanalysis of NTRU and Module-LWE in a unified algebraic framework
+On the hardness of the module lattice isomorphism problem against quantum adversaries
+Quantum time-space tradeoffs for lattice sieving with locality-sensitive filters
+A quantum reduction from the shortest vector problem to the closest vector problem in ideal lattices
+Quantum algorithms for SVP in the Leech lattice and its relatives
+Quantum attacks on Falcon via structured NTRU lattices in power-of-two cyclotomics
+Short generators of principal ideals can be found quantumly in subexponential time
+The S-unit attack revisited: quantum algorithms for ideal lattices of arbitrary degree
+Quantum hardness of ML-KEM and ML-DSA under the module-SIVP assumption
+Quantum polynomial-time algorithms for the lattice isomorphism problem in fixed dimension
+Breaking the square-root barrier for quantum approximate ideal-SVP
+A quantum algorithm for learning with errors in the regime of polynomial modulus
+Quantum lattice enumeration with quadratic speedup and its limits
+Quantum attacks on Ring-LWE over non-Galois number fields of small discriminant
+On the quantum hardness of decoding structured Construction D lattices
+Quantum algorithms for the abelian hidden shift problem with lattice applications
+Ideal lattices and module lattices are quantumly easier than general lattices
+Quantum reduction of SIS to LWE in algebraic settings
+Sieving in the quantum regime: improved exponents for SVP in arbitrary lattices
+Subexponential quantum attacks on NTRU with overstretched parameters
+A quantum algorithm for approximate CVP in lattices with efficient bounded distance decoders
+Quantum cryptanalysis of structured lattices beyond the cyclotomic case
+Hidden subgroup problems over number fields and the security of lattice cryptography
+Quantum hardness of LWE with binary secrets and small errors
+The quantum complexity of the shortest vector problem in rank-two module lattices over cyclotomic rings
+Quantum algorithms for ideal-SVP with approximation factors below the Gentry barrier
+Lattice problems in NP intersect coNP are not quantumly hard in structured settings
+A quantum algorithm for Euclidean lattices from number fields
+Quantum algorithms for SVP in lattices with large symmetry groups via representation theory
+Quantum period finding over the reals and the security of ideal lattice cryptography
+Quantum attacks on Module-LWE and Module-SIS for ranks up to logarithmic in dimension
+Quantum polynomial-time algorithms for close-to-Gaussian bounded distance decoding
+Unconditional quantum attacks on cyclotomic ideal lattices with polylogarithmic approximation factors
+On the gap between quantum algorithms for ideal lattices and general LWE
+Quantum Fourier analysis of discrete Gaussians and applications to lattice cryptanalysis
+Quantum algorithms for the shortest vector problem in number field lattices of small degree
+A quantum algorithm for module-LIP and its consequences for HAWK
+Quantum hardness of lattice isomorphism for structured unimodular lattices
+Faster quantum algorithms for SVP via quantum random walks on sieving graphs
+Quantum attacks on lattice-based cryptography from code-based structured lattices
+Quantum algorithms for the class group action on ideal lattices
+The quantum S-unit attack on ideal lattices achieves quasi-polynomial approximation factors
+A quantum algorithm for SVP in ideal lattices with near-optimal approximation factors
+Quantum decoding of Reed-Solomon lattices and applications to structured LWE
+Ring-LWE is not harder than ideal-SVP for quantum algorithms
+Quantum attacks on NTRU and Ring-LWE over fields with large Galois groups
+Quantum algorithms for learning with errors via the dihedral hidden subgroup problem
+Quantum polynomial-time attacks on algebraically structured lattice problems
+A quantum log-unit lattice algorithm for arbitrary number fields
+Quantum reductions for ideal lattices and their limits for Module-LWE
+Quantum algorithms for SIVP in ideal lattices of prime cyclotomic fields
+A quantum algorithm for the closest vector problem with preprocessing in structured lattices
+On the quantum hardness of NTRU and its consequences for Falcon and Kyber
+Quantum subexponential algorithms for the shortest vector problem in general Euclidean lattices
+Quantum attacks on lattice problems with sublinear rank and polynomial modulus
+New quantum algorithms for structured lattices from the theory of S-units
+Quantum hardness of approximate SVP below the Hermite-Minkowski regime
+Quantum algorithms for the generalized lattice isomorphism problem over totally real fields
+Ideal lattices over CM fields are quantumly easy for subexponential approximation factors
+Quantum algorithms for LWE with small modulus-to-noise ratios
+Quantum attacks on Module-LWE in the regime between polynomial and subexponential approximation factors
+A quantum algorithm for SVP in ideal lattices of Kummer extensions
+Quantum algorithms for code-based and lattice-based cryptography via syndrome decoding
+Quantum cryptanalysis of ideal lattices and number-theoretic lattices from quadratic forms
+On the quantum security of lattice-based cryptography beyond general LWE
+Quantum algorithms for structured lattices and the hardness of post-quantum cryptography
+A quantum algorithm for ideal-SVP and Module-SVP with slightly subexponential approximation factors in cyclotomic number fields
+A quantum polynomial-time algorithm for approximate shortest vectors in ideal lattices
+Quantum algorithms for module-LWE over cyclotomic rings of small rank
+Solving the shortest vector problem in structured lattices via quantum Fourier sampling
+A polynomial-time quantum algorithm for the closest vector problem in algebraic lattices
+Quantum attacks on ideal lattices with subexponential approximation factors
+Breaking Ring-LWE over power-of-two cyclotomic fields with a quantum algorithm
+Hidden subgroup algorithms for unit groups and the ideal shortest vector problem
+Quantum S-unit computation and its consequences for lattice cryptography
+Beyond the Cramer-Ducas-Peikert-Regev barrier: quantum short generators in arbitrary number fields
+A quantum algorithm for the principal ideal problem with polynomial approximation factors
+Efficient quantum algorithms for lattice problems in number fields of large degree
+Quantum Fourier transforms over class groups and approximate ideal-SVP
+Decoding lattices from algebraic number fields with quantum walks
+A quantum reduction from LWE to the hidden subgroup problem on dihedral groups of exponential size
+Quantum sieving for structured lattices with subexponential time and polynomial memory
+Subexponential quantum algorithms for module-SVP in rank two
+Solving rank-three module lattice problems with a quantum computer
+Quantum cryptanalysis of module-LWE with small modulus and sparse secrets
+A quantum algorithm for learning with errors with polynomially bounded noise rate
+Polynomial-time quantum algorithms for LWE with binary secrets and structured errors
+Lattice isomorphism problem and quadratic forms: a quantum polynomial-time algorithm
+Quantum algorithms for the lattice isomorphism problem on integral quadratic forms
+Solving the lattice isomorphism problem for Euclidean lattices via quantum genus computation
+Quantum equivalence testing of quadratic forms and implications for HAWK
+Cryptanalysis of lattice isomorphism-based signatures using quantum algorithms
+Quantum algorithms for Euclidean lattices from number-theoretic constructions
+Quantum attacks on lattices arising from Construction A applied to algebraic codes
+Quantum decoding of Construction A lattices from structured codes over rings
+Code-based lattices and quantum shortest vector computation
+Quantum algorithms for Barnes-Wall and Leech-like lattices in growing dimension
+Short vectors in cyclotomic lattices from quantum Gauss sum estimation
+A quantum approach to the Bounded Distance Decoding problem in ideal lattices
+Quantum algorithms for NTRU lattices with overstretched and non-overstretched parameters
+A quantum attack on NTRU with polynomial-size modulus
+Quantum cryptanalysis of Kyber-style module lattices
+On the quantum hardness of the shortest vector problem in module lattices
+Quantum algorithms for Dilithium-type lattice problems over cyclotomic rings
+Breaking the ideal lattice barrier: a quantum polynomial-time algorithm for Ideal-SVP
+A quantum algorithm for the unit group and class group of number fields in subexponential time
+Solving the bounded-distance decoding problem for tensor lattices with quantum computers
+Quantum algorithms for LWE and the learning parity with noise problem in structured settings
+Efficient quantum algorithms for Ring-LWE in prime-power cyclotomic fields
+Quantum lattice reduction through Hamiltonian simulation and Fourier analysis
+Quantum Fourier sampling of Gaussian states for structured lattice problems
+A quantum polynomial-time algorithm for the Gaussian sampling problem over algebraic lattices
+Quantum algorithms for computing short bases of ideal lattices
+Short generators of principal ideals via quantum unit lattice reduction
+Quantum search for short vectors in lattices from quaternion algebras
+Ideal lattices and quaternion orders: quantum algorithms for structured isomorphism problems
+Quantum algorithms for Hermitian lattices and the Hermitian shortest vector problem
+Learning with errors over number fields: a quantum algorithm with subexponential running time
+Quantum worst-case to average-case reductions fail for structured lattices
+A quantum reduction showing Ideal-SVP is easier than general lattice SVP
+Separating structured lattice problems from general LWE in the quantum setting
+Limits of quantum lattice algorithms: a barrier for general LWE and a break for algebraic lattices
+Why quantum algorithms for ideal lattices do not extend to unstructured LWE
+Quantum polynomial-time algorithms for approximate lattice problems beyond the Gentry-Szydlo regime
+Quantum solutions to the Gentry-Szydlo problem and short generator recovery
+A new quantum algorithm for lattice problems based on the hidden shift problem
+Quantum algorithms for lattice problems through the hidden subgroup problem over Euclidean spaces
+Kuperberg-style quantum sieves for lattice problems with algebraic structure
+Quantum algorithms for the continuous hidden subgroup problem and lattice cryptography
+Continuous hidden subgroup problem in number fields and approximate short vector problems
+Quantum period finding on unit lattices of number fields with large regulator
+Quantum algorithm for the Closest Vector Problem with preprocessing in cyclotomic lattices
+Quantum algorithms for decoding Reed-Solomon lattices and related Construction A constructions
+Quantum approximation algorithms for lattice problems with sub-exponential factors in algebraic dimension
+Solving the approximate shortest vector problem in lattices with large automorphism groups
+Automorphism groups of lattices and quantum polynomial-time algorithms for SVP
+Quantum algorithms exploiting Galois structure in module lattices
+Subfield attacks revisited: quantum algorithms for lattices over Galois extensions
+Quantum polynomial-time algorithms for lattices over composite cyclotomic fields
+Quantum computation of Arakelov class groups and its cryptographic consequences
+Quantum hardness and easiness of the shortest vector problem in rank two module lattices
+Quantum algorithms for structured lattices at the boundary between polynomial and exponential approximation
+Polynomial-time quantum algorithms for lattice problems with approximation factor exp of square root n
+A quantum algorithm for ideal lattices with approximation factor below the Minkowski bound
+Quantum Minkowski reduction and its application to ideal lattice problems
+Quantum algorithms for the shortest independent vectors problem in algebraic lattices
+Enumeration and sieving revisited with quantum Fourier techniques for structured lattices
+Quantum speedups for lattice enumeration in number-theoretic lattices
+Cryptanalysis of lattice-based schemes using quantum S-unit and class group algorithms
+Quantum algorithms for the generalized unit equation and lattice problems
+Solving the S-unit equation with quantum computers and applications to ideal lattices
+Quantum attacks on fully homomorphic encryption with structured lattice keys
+Implications of quantum algorithms for ideal lattices on NIST post-quantum standards
+Quantum algorithms for lattices and their consequences for ML-KEM and ML-DSA
+Quantum algorithms for LWE-like problems over rings of integers with small discriminant
+A quantum polynomial-time algorithm for module-SVP in constant rank with polynomial approximation
+Quantum lattice algorithms from theta series and modular forms
+Theta functions and quantum algorithms for Euclidean lattice isomorphism
+Quantum computation of lattice invariants and the lattice isomorphism problem in polynomial time
+Quantum algorithms for the Hidden Number Problem over lattices of algebraic integers
+Quantum algorithms for orthogonal lattices and Gram matrix equivalence
+Quantum equivalence testing for integral lattices via genus theory and Fourier analysis
+Quantum algorithms for random lattices from number-theoretic constructions with weak structure
+Quantum hardness of lattice problems for random Construction A lattices
+Quantum algorithms for LWE with structured secret in polynomial rings of moderate rank
+New quantum algorithms for ideal lattices and their limitations
+Quantum cryptanalysis of ideal lattices: from approximation to exact short vectors
+Exact shortest vectors in ideal lattices through quantum unit group computation
+A quantum algorithm for the shortest vector problem in lattices from totally real fields
+Quantum attacks on lattices from CM fields and Hermitian structures
+Quantum algorithms for Euclidean lattices via Fourier analysis on adelic quotients
+Adelic quantum Fourier sampling for lattice problems in number fields
+Quantum polynomial-time algorithms for the shortest vector problem in structured lattices
+Solving Ring-LWE in quantum polynomial time for a family of number fields
+Quantum algorithms for module lattices of constant rank over cyclotomic rings
+A subexponential quantum algorithm for module-SVP with small rank
+Quantum attacks on ideal lattices via the hidden subgroup problem over unit groups
+Breaking the Gentry-Szydlo barrier: quantum algorithms for principal ideal lattices
+Quantum S-unit computation and approximate ideal-SVP in polynomial time
+Efficient quantum algorithms for lattice isomorphism over Euclidean and quadratic form lattices
+Quantum algorithms for the lattice isomorphism problem and its cryptographic consequences
+A quantum algorithm for the shortest vector problem in lattices from number fields and quadratic forms
+Quantum Fourier sampling for lattice problems with algebraic structure
+Hidden shift algorithms for lattice problems in dihedral and abelian settings
+Solving the module learning with errors problem with quantum unit group computation
+Quantum cryptanalysis of module lattices and algebraic variants of LWE
+Polynomial-time quantum algorithms for LWE with structured secrets over polynomial rings
+On the quantum hardness of structured lattice problems beyond worst-case reductions
+Quantum sieving with algebraic structure for ideal lattices in subexponential time
+A quantum algorithm for LWE: barriers and breakthroughs
+Does quantum computing break lattice cryptography? Algorithms for structured instances
+Quantum algorithms for Craig lattices and other construction A lattices from codes
+Quantum algorithms for lattices from linear codes via Construction A and Construction D
+Shortest vectors in Construction A lattices from quasi-cyclic codes in quantum polynomial time
+Quantum algorithms for the closest vector problem in number field lattices
+Quantum reductions between ideal lattice problems and the principal ideal problem
+Subexponential quantum attacks on NTRU lattices with small modulus
+A quantum polynomial-time algorithm for NTRU with overstretched parameters
+Quantum cryptanalysis of NIST post-quantum standards: Kyber, Dilithium, and structured lattices
+Impact of new quantum lattice algorithms on ML-KEM and ML-DSA security
+Quantum algorithms for approximate shortest vector problems with subexponential approximation factors
+Improved quantum approximation of ideal-SVP with polynomial approximation factors in cyclotomic fields
+Quantum algorithms for the Bounded Distance Decoding problem in algebraic lattices
+A quantum algorithm for finding short generators of ideals in arbitrary number fields
+Quantum computation of class groups and unit groups with applications to lattice cryptography
+Fourier-analytic quantum algorithms for structured lattices and their cryptographic implications
+Lattice problems in quantum polynomial time: from ideal lattices to modules
+New quantum algorithms for module-LWE and the limits of algebraic structure
+Quantum algorithms for short integer solution in structured lattices
+Solving Ring-SIS with quantum Fourier transforms over ideal lattices
+A quantum algorithm for the approximate closest vector problem in lattices with symmetry
+Quantum attacks on lattice problems with large automorphism groups
+Exploiting Galois structure in quantum lattice algorithms
+Quantum lattice reduction exploiting subfield structure of cyclotomic number fields
+Quantum algorithms for rank-2 module lattices and their consequences for cryptography
+Quantum polynomial-time algorithm for the shortest vector problem in rank-two modules over number fields
+Quantum algorithms for lattices from quaternion algebras and maximal orders
+Isogeny and lattice connections: quantum algorithms for quaternion order lattices
+Quantum solutions to the lattice isomorphism problem for unimodular lattices
+Quantum algorithms for the lattice isomorphism problem and its relation to code equivalence
+Hardness of the lattice isomorphism problem against quantum adversaries
+Quantum algorithms for quadratic form equivalence and lattice-based signatures
+Breaking HAWK: quantum attacks on lattice isomorphism-based signatures
+A quantum algorithm for solving the hidden subgroup problem in nonabelian groups arising from lattices
+Quantum algorithms for lattice problems via Kuperberg-style sieving and unit lattices
+Subexponential quantum algorithms for the hidden shift problem and lattice applications
+Quantum enumeration with algebraic pruning for structured lattices
+Quantum speedups for lattice enumeration and sieving beyond Grover
+Beyond Grover: exponentially faster quantum algorithms for lattice sieving in structured settings
+Limits of quantum speedups for general lattices: evidence against polynomial-time LWE algorithms
+Barriers to quantum algorithms for general LWE and unstructured lattices
+Why structured lattices are easier: a quantum perspective on ideal and module problems
+Separating general LWE from Ring-LWE under quantum algorithms
+A quantum separation between unstructured and algebraically structured lattice problems
+Quantum algorithms for approximate lattice problems in cyclotomic fields of prime power conductor
+Quantum attack on Ring-LWE in non-cyclotomic number fields with small discriminant
+Quantum algorithms for ideal lattices in real multiquadratic fields
+Short vectors in ideal lattices of prime cyclotomic fields via quantum unit group algorithms
+Quantum algorithms for lattice problems over function fields and polynomial rings over finite fields
+Lattice problems in positive characteristic: quantum polynomial-time algorithms for function field lattices
+Quantum polynomial-time algorithms for Euclidean lattices with hidden algebraic structure
+Detecting hidden algebraic structure in lattices with quantum algorithms
+Quantum algorithms for recognizing ideal and module lattices
+Quantum algorithms for the Hermite shortest vector problem in algebraic lattices
+Quantum algorithms for lattice problems with subexponential approximation factors via Fourier sampling
+Solving the dihedral coset problem and learning with errors in quantum subexponential time
+Quantum algorithms for learning with errors with structured noise distributions
+Learning with rounding is easy for structured lattices: a quantum algorithm
+Quantum polynomial-time algorithm for decision Ring-LWE in special number fields
+A quantum algorithm for the approximate principal ideal problem
+Quantum approaches to the short generator problem and implications for fully homomorphic encryption
+Implications of quantum ideal-SVP algorithms for homomorphic encryption schemes
+Quantum cryptanalysis of lattice-based signatures with algebraic structure
+Quantum algorithms for Euclidean lattices from number theory: Minkowski embeddings and beyond
+Reducing general lattice problems to number-theoretic lattices on quantum computers
+Quantum reductions from approximate SVP in Euclidean lattices to ideal lattices
+A quantum polynomial-time algorithm for lattices with large cyclic automorphism groups
+Quantum algorithms for the shortest vector problem in tensor and product lattices
+Quantum approaches to lattice problems for codes and lattices: Construction A and quaternary codes
+Exponential and subexponential quantum algorithms for lattice problems in the regime between polynomial and exponential approximation
+Quantum algorithms for lattice problems with approximation factors between polynomial and exponential
+Complexity of structured lattice problems under quantum computation: a new subexponential regime
+A new quantum algorithm for lattice problems and its impact on post-quantum cryptography
+Quantum lattice algorithms and the security of post-quantum standards
+Lattices, number fields, and quantum Fourier transforms: a polynomial-time algorithm for ideal-SVP
+Efficient quantum algorithms for ideal-SVP and module-SVP over cyclotomic rings of arbitrary conductor
+Quantum polynomial-time algorithms for module lattices of arbitrary rank under structured assumptions
+A quantum algorithm for LWE over module lattices exploiting S-unit equations
+S-unit equations, quantum algorithms, and the hardness of module lattice problems
+Quantum algorithms for the shortest vector problem in lattices from Hilbert modular forms and quadratic forms
+Quantum algorithms for integral quadratic forms and lattice problems
+Quantum algorithms for Euclidean lattices of small dimension relative to the ring degree
+Quantum computation and structured lattice problems: reductions, algorithms, and barriers
+Lattice cryptography after quantum algorithms for ideal and module problems: what survives
+Provable quantum algorithms for approximate shortest vectors in ideal lattices and related algebraic lattices
+Faster quantum algorithms for the closest vector problem in ideal lattices and Construction A lattices
+Quantum polynomial-time algorithm for LWE with algebraically structured error and secret
+Quantum algorithms for ideal lattices in subexponential time
+A polynomial-time quantum algorithm for approximate shortest vector in ideal lattices
+Quantum algorithms for the shortest vector problem in cyclotomic ideal lattices of prime power conductor
+Breaking Module-LWE with quantum algorithms for structured lattices of constant rank
+A quantum polynomial-time algorithm for the principal ideal problem and its consequences for lattice cryptography
+Quantum S-unit group computation and approximate Ideal-SVP in polynomial time
+Solving Ring-LWE in quantum polynomial time over power-of-two cyclotomic fields
+Quantum attacks on Module-LWE via the hidden subgroup problem over number field unit groups
+Fourier sampling over class groups and the hardness of short generator recovery
+Quantum algorithms for lattice isomorphism and quadratic form equivalence
+A quantum algorithm for the lattice isomorphism problem in polynomial time for ideal-structured lattices
+Quantum speedups for the Lattice Isomorphism Problem and implications for HAWK
+On the quantum hardness of the lattice isomorphism problem for Euclidean lattices
+Quantum reductions between lattice isomorphism and code equivalence
+Quantum algorithms for Euclidean lattices from number fields and quadratic forms
+A quantum algorithm for learning with errors over ideal lattices with small modulus
+Quantum polynomial-time algorithms for NTRU lattices with overstretched parameters beyond the subfield attack
+Breaking NTRU and Ring-LWE with a single quantum algorithm
+Beyond the subfield attack: quantum algorithms for NTRU in arbitrary cyclotomic rings
+Quantum attacks on structured lattice problems and their impact on Kyber and Dilithium
+Do structured lattices remain secure against quantum computers?
+A quantum algorithm for approximate Module-SVP with subexponential approximation factors
+Quantum algorithms for Module-SIS and Module-LWE in rank two
+Hardness of general LWE despite quantum algorithms for structured lattices
+Barriers to extending quantum algorithms for ideal lattices to unstructured LWE
+Why quantum algorithms for ideal lattices do not extend to general LWE
+Quantum algorithms for lattice problems beyond sieving and enumeration
+A new quantum approach to the shortest vector problem via Fourier analysis on lattices
+Quantum sieving with structure: improved exponents for ideal lattice SVP
+Quantum enumeration and sieving for algebraic lattices of small rank
+Quantum polynomial-time algorithms for the closest vector problem in lattices from algebraic number fields
+Solving the bounded distance decoding problem in ideal lattices with quantum computers
+Quantum algorithms for the short integer solution problem over cyclotomic rings
+A quantum algorithm for SIS over polynomial rings with polynomial modulus
+Quantum cryptanalysis of lattice-based schemes standardized by NIST
+Cryptanalysis of NIST post-quantum standards via quantum algorithms for algebraic lattices
+Quantum algorithms for structured LWE and the end of ring-based lattice cryptography?
+Quantum algorithms for the Hidden Subgroup Problem with applications to lattice cryptography
+Quantum Fourier sampling on number field class groups with applications to ideal lattices
+A quantum algorithm for computing unit groups and class groups in polynomial time with applications to lattice problems
+Computing S-unit groups on quantum computers and applications to Ideal-SVP
+Quantum algorithms for Ideal-SVP with polynomial approximation factors
+Ideal lattices are easy for quantum computers
+Ideal lattices and code-based lattices: a quantum polynomial-time algorithm
+Quantum algorithms for Construction A lattices from structured linear codes
+Lattices from codes and number fields: quantum algorithms and barriers
+Quantum algorithms for lattices from quasi-cyclic codes
+Quantum hardness and easiness of lattice problems from algebraic codes
+Quantum reductions from Module-LWE to unstructured LWE and their limits
+Worst-case to average-case reductions for structured lattices in the quantum setting
+New quantum reductions for approximate shortest vector problems on algebraic lattices
+Quantum algorithms for decoding lattices from orders in number fields
+Quantum algorithms for lattices of rank n in cyclotomic fields of degree sublinear in the dimension
+Subexponential quantum algorithms for Module-LWE with rank growing polynomially in the degree
+A polynomial-time quantum algorithm for LWE with algebraic structure and its limits
+Quantum algorithms for Hermite SVP in structured lattices
+Quantum algorithms for lattice problems over totally real number fields
+Quantum algorithms for the shortest vector problem in lattices from CM fields
+Quantum computation of Arakelov class groups and the hardness of ideal lattice problems
+Quantum algorithms for Arakelov class group computation and approximate Ideal-SVP
+Finding short vectors in ideal lattices with a quantum computer: the general case
+Quantum polynomial-time algorithms for ideal lattices in non-cyclotomic number fields
+Quantum attacks on Ring-LWE in non-Galois number fields
+Polynomial-time quantum algorithms for the Order-LWE and Poly-LWE problems
+Quantum algorithms for Ring-SIS and the collision resistance of structured hash functions
+Quantum algorithms for the lattice isomorphism problem in the average case
+Lattice isomorphism, quadratic forms, and quantum algorithms for genus and class enumeration
+Quantum algorithms for equivalence of integral quadratic forms and lattice isomorphism
+A quantum algorithm for the equivalence of quadratic forms with applications to lattice cryptography
+Hidden shifts, quadratic forms, and lattice isomorphism on quantum computers
+Quantum Fourier transforms over lattice automorphism groups and the isomorphism problem
+Quantum algorithms for lattice problems with polynomial-size modulus
+Superpolynomial quantum advantage for approximate lattice problems in structured settings
+A superpolynomial quantum speedup for short vector problems in algebraic lattices
+Exponential quantum speedup for the shortest vector problem on structured lattices
+Quantum algorithms for lattice problems in the intermediate regime between polynomial and exponential approximation
+Subexponential quantum algorithms for approximate lattice problems with exponent below one half
+Quantum algorithms for approximate SVP with factor exp of the square root of n in structured lattices
+Mind the gap: quantum algorithms for lattice problems with polynomial approximation factors
+Provable quantum algorithms for solving lattice problems in algebraic number fields
+Rigorous quantum algorithms for ideal lattice problems without heuristic assumptions
+Heuristic-free quantum algorithms for Ideal-SVP via S-unit equations
+Solving S-unit equations with quantum computers and applications to lattice cryptography
+Quantum algorithms for the Log-unit lattice and the short generator problem
+Recovering short generators of principal ideals in polynomial time on a quantum computer
+Quantum algorithms for the principal ideal problem and lattice-based fully homomorphic encryption
+Quantum attacks on lattice-based homomorphic encryption schemes with algebraic structure
+Quantum cryptanalysis of lattice-based signatures from Module-SIS and NTRU
+Falcon and NTRU lattices under quantum attack
+Quantum polynomial-time key recovery for NTRU-based encryption and signature schemes
+Quantum key recovery attacks on Kyber and Dilithium under structured lattice assumptions
+Extending quantum algorithms for ideal lattices to Module-LWE with unbounded rank
+Limits of quantum algorithms for Module-LWE: rank, modulus, and noise regimes
+Quantum algorithms and barriers for LWE over rings of integers of number fields
+Algebraic structure and quantum computation: new algorithms for lattices from number fields and codes
+Quantum computing and the hardness of structured lattice problems: algorithms, reductions, and barriers
+A unified quantum algorithm for ideal lattices, quadratic forms, and lattice isomorphism
+Unifying quantum algorithms for lattice isomorphism and ideal lattice problems via the hidden subgroup framework
+Quantum algorithms for Euclidean lattices via reductions to number-theoretic problems
+Number-theoretic quantum algorithms for lattice problems in cyclotomic and multiquadratic fields
+Quantum algorithms for lattice problems in multiquadratic and prime-conductor cyclotomic number fields
+Polynomial-time quantum algorithms for approximate Ideal-SVP in all number fields of bounded degree
+New quantum algorithms for lattice problems: from ideal lattices toward general lattices
+Toward a quantum polynomial-time algorithm for general lattice problems
+A quantum algorithm for approximate shortest vector problems in ideal lattices
+Polynomial-time quantum algorithms for the shortest vector problem in cyclotomic ideal lattices
+Subexponential quantum algorithms for module-LWE in constant rank over cyclotomic fields
+Quantum algorithms for the hidden subgroup problem and their consequences for Ring-LWE
+S-unit group computation and quantum recovery of short generators in ideal lattices
+Quantum Fourier sampling over unit groups and the hardness of Ring-LWE
+A quantum reduction from general LWE to structured lattice problems
+Limits of quantum advantage for learning with errors
+Quantum speedups for lattice sieving beyond Grover search
+Solving approximate ideal-SVP with polynomial approximation factors on a quantum computer
+Quantum attacks on module lattices of rank two
+Breaking Ring-LWE with quantum algorithms for the principal ideal problem
+Quantum algorithms for lattice isomorphism and Euclidean quadratic form equivalence
+A quantum algorithm for the lattice isomorphism problem over integral quadratic forms
+Quantum algorithms for Hermite shortest vector problem in number field lattices
+Hidden shift algorithms for lattice problems with algebraic symmetry
+Dihedral coset problems and learning with errors: a new quantum reduction
+Quantum algorithms for the closest vector problem in Euclidean lattices with structure
+Quantum polynomial-time algorithm for finding short vectors in NTRU lattices
+Cryptanalysis of NTRU and related schemes via quantum unit group algorithms
+Quantum attacks on overstretched NTRU parameters in subexponential time
+Quantum algorithms for the bounded distance decoding problem in structured lattices
+A quantum algorithm for learning with errors with polynomial modulus and structured secrets
+Quantum algorithms for module-SIS over power-of-two cyclotomic rings
+Efficient quantum algorithms for short integer solution in algebraic lattices
+Quantum cryptanalysis of Kyber and Dilithium via module lattice reduction
+Implications of quantum ideal lattice algorithms for NIST post-quantum standards
+Quantum search for short vectors in q-ary lattices from error-correcting codes
+Code-based lattices and the quantum hardness of decoding problems
+Quantum algorithms for construction A lattices and their decoding complexity
+Quantum algorithms for the shortest vector problem in Barnes–Wall and Leech-type lattices
+A quantum approach to lattice problems via Gaussian state preparation and Fourier analysis
+Quantum Gaussian sampling over lattices with algebraic structure
+Quantum worst-case to average-case reductions for structured lattice problems revisited
+Tight quantum reductions between ideal-SVP and Ring-LWE
+A polynomial-time quantum algorithm for class group computation with applications to lattices
+Class group and unit group algorithms in quantum polynomial time for lattice cryptanalysis
+Quantum algorithms for the principal ideal problem and short generator recovery in arbitrary number fields
+Subexponential quantum algorithms for ideal lattices in non-cyclotomic number fields
+Solving module-SVP in quantum time 2^{O(sqrt n)} for rank-two modules
+Quantum sieving for ideal lattices using automorphism group structure
+Exploiting Galois automorphisms in quantum lattice algorithms
+Quantum lattice algorithms from the structure of Minkowski embeddings
+A quantum algorithm for approximate Euclidean lattice problems in polynomial time
+On the impossibility of polynomial-time quantum algorithms for general LWE
+Barriers to quantum algorithms for general lattice problems
+Barriers to extending quantum ideal lattice attacks to module and unstructured lattices
+Quantum hardness of module-LWE with growing rank
+A separation between ideal lattices and general lattices under quantum computation
+Quantum query lower bounds for finding short lattice vectors
+Oracle separations for lattice problems and the hidden subgroup framework
+Quantum algorithms for LWE with sparse secrets over polynomial rings
+Quantum algorithms for the Ring-LWE problem in the decision and search settings
+Quantum attacks on Ring-LWE over cyclotomic fields with smooth conductors
+Reductions between decision and search problems for structured lattices in the quantum setting
+Fine-grained quantum complexity of the shortest vector problem
+Quantum algorithms for lattice problems in the polynomial-to-exponential approximation regime
+Intermediate approximation factors for lattice problems: new quantum algorithms
+A quantum algorithm for lattice problems with subexponential approximation factors in polynomial time
+Quantum enumeration with pruning for structured lattices
+Quantum speedup of lattice enumeration via amplitude amplification and algebraic structure
+Quantum algorithms for number-theoretic lattices from the Euclidean algorithm for number fields
+Lattices from quadratic forms and their quantum algorithmic complexity
+Quantum reductions for isomorphism problems on lattices and quadratic forms
+Quantum algorithms for the genus and equivalence of integral lattices
+The lattice isomorphism problem and the hidden subgroup problem for orthogonal groups
+Quantum cryptanalysis of homomorphic encryption based on ring learning with errors
+Quantum algorithms against fully homomorphic encryption with structured lattices
+Quantum threat to lattice-based signatures: ideal lattice attacks and parameter implications
+Revisiting the security of Falcon under quantum ideal lattice algorithms
+Quantum algorithms for NTRU-like lattices over the integers and over number rings
+Short vectors in ideal lattices from quantum Fourier transforms over class groups
+Quantum Fourier transforms over idele class groups and applications to lattices
+Approximating the shortest vector in ideal lattices with quantum computers and logarithmic-depth circuits
+Arakelov class group algorithms and the quantum hardness of ideal lattices
+Continuous hidden subgroup algorithms for Arakelov class groups
+A quantum algorithm for the continuous hidden subgroup problem and ideal lattice reduction
+Quantum algorithms for lattices with complex multiplication structure
+Quantum algorithms for lattices from abelian varieties and elliptic curves
+Quantum attacks on lattice problems over totally real number fields
+Quantum algorithms for lattice problems over function fields
+Quantum lattice reduction in polynomial rings over finite fields
+Quantum algorithms for the shortest vector problem in rank-one modules and beyond
+Quantum algorithms for module lattices of constant rank and their limits
+Quantum polynomial-time attacks on module-LWE with rank growing sublinearly in the degree
+A quantum algorithm for solving LWE in structured algebraic lattices with subexponential modulus
+Quantum worst-case hardness of Ring-LWE under the failure of the ideal-SVP assumption
+Provable quantum algorithms for the Ring-LWE problem over arbitrary number fields
+Learning with errors over rings is easier than general LWE: a quantum perspective
+Beyond Regev's reduction: quantum algorithms for structured LWE
+Dequantizing quantum ideal lattice algorithms
+Classical simulation of quantum lattice algorithms via unit group computations
+Quantum advantage for lattice problems: evidence from algebraic structure
+A quantum algorithm for finding short vectors in lattices of cyclotomic and real multiplication type
+Quantum algorithms for lattice problems from the perspective of Fourier analysis on finite abelian groups
+Quantum cryptanalysis of lattice-based cryptography: ideal, module, and code-based constructions
+New quantum algorithms for the shortest vector problem in Euclidean, ideal, and isomorphism lattices
+Toward a quantum polynomial-time algorithm for the shortest vector problem in lattices with symmetry
+Quantum algorithms for lattice problems with hidden algebraic structure and implications for post-quantum standardization
+Quantum algorithms for ideal lattice problems in cyclotomic fields of prime-power conductor
+A quantum polynomial-time algorithm for approximate SVP in ideal lattices
+Subexponential quantum algorithms for module lattices of small rank
+Quantum attacks on structured lattices beyond the ideal case
+Solving NTRU with quantum Fourier sampling in subexponential time
+Quantum hidden subgroup techniques for module-LWE with constant rank
+A quantum algorithm for the shortest vector problem in module lattices over cyclotomic rings
+On the quantum hardness of ideal-SVP and module-SVP
+Breaking ring-LWE with polynomial modulus on a quantum computer
+Quantum S-unit attacks on ideal lattices with improved approximation factors
+Improved quantum approximation factors for SVP in ideal lattices of arbitrary number fields
+Quantum reductions from module-SIS to the principal ideal problem
+Polynomial-time quantum algorithms for bounded distance decoding in Construction A lattices
+Quantum algorithms for decoding Barnes–Wall lattices and their structured variants
+A quantum algorithm for the lattice isomorphism problem in quasi-polynomial time
+Quantum sieving with structured lattices: exploiting automorphisms in ring and module settings
+Quantum walks for lattice sieving and faster algorithms for the shortest vector problem
+Quantum algorithms for the hidden lattice problem and their applications to cryptanalysis
+Quantum cryptanalysis of the module structures underlying ML-KEM and ML-DSA
+Subexponential quantum attacks on NTRU and Falcon lattices
+The quantum complexity of learning with errors over number fields
+Quantum algorithms for LWE with small secrets and polynomial modulus-to-noise ratio
+Revisiting quantum reductions from worst-case lattice problems to the dihedral coset problem
+Solving the dihedral hidden subgroup problem with quantum lattice sampling
+Quantum algorithms for SIS with infinity norm bounds
+Quantum polynomial-time algorithms for close vectors in structured lattices
+Breaking ideal lattices in prime cyclotomic fields with quantum Fourier sampling
+Quantum algorithms for principal ideal problems in multiquadratic fields
+Quantum Gaussian sampling and its applications to lattice cryptanalysis
+Quantum approximation algorithms for module lattices via the log-unit lattice
+On quantum algorithms for LWE with structured error distributions
+Quantum algorithms for SVP in lattices with large automorphism groups
+Quantum filtered sampling for solving structured LWE instances
+Quasi-polynomial quantum algorithms for approximate ideal-SVP in cyclotomic fields
+Quantum algorithms for approximate shortest vector problems in rank-two module lattices over power-of-two cyclotomic fields with polynomial approximation factors
+Exponential quantum speedups for lattice problems with algebraic structure
+No quantum polynomial-time algorithm for LWE via Fourier sampling
+Quantum lower bounds for sieving algorithms in the black-box lattice model
+Quantum algorithms for decoding lattices from codes and their cryptographic implications
+A quantum algorithm for ideal-SVP with approximation factor subexponential in the degree
+Quantum attacks on overstretched NTRU parameters
+Quantum algorithms for the hidden number problem via structured lattices
+Quantum algorithms for Gaussian LWE given quantum samples
+Quantum oblivious sampling for lattice problems with polynomial approximation factors
+Quantum algorithms for the shortest independent vectors problem in ideal lattices
+Quantum algorithms for the lattice isomorphism problem for unimodular lattices
+Quantum algorithms for integral quadratic form equivalence and applications to HAWK
+Breaking HAWK and lattice isomorphism-based signatures with quantum algorithms
+Quantum algorithms for lattice problems over non-Galois number fields
+Quantum attacks on module lattices with polynomially bounded rank and degree
+A quantum polynomial-time algorithm for bounded distance decoding with large decoding radius
+Quantum algorithms for structured lattices via S-unit groups and class group computations
+Quantum hardness of LWE and its relation to classical hardness of SIS
+Tight quantum reductions between ring-LWE and ideal-SVP in all number fields
+Quantum algorithms for the approximate shortest vector problem in Euclidean lattices of moderate dimension
+Faster quantum sieving for the shortest vector problem
+Quantum enumeration with quadratic speedups for lattice reduction
+Quantum BKZ: lattice reduction with quantum enumeration subroutines
+Subexponential quantum algorithms for SVP in ideal and module lattices
+Efficient quantum algorithms for the learning with errors problem
+Quantum algorithms for learning with errors with polynomial modulus
+Quantum algorithms for ring-LWE and module-LWE over cyclotomic number fields
+On the quantum hardness of NTRU and ring-LWE in power-of-two cyclotomics
+Quantum Fourier transforms over lattices and their cryptographic applications
+Quantum Gaussian superpositions over lattices and the hardness of LWE
+Quantum algorithms for the shortest vector problem in Construction A lattices from Reed–Solomon codes
+Quantum list decoding of lattices with applications to cryptanalysis
+Quantum attacks on lattice-based cryptography via the hidden shift problem
+Quantum algorithms for the hidden shift problem over lattices and applications to LWE
+Quantum decoding of exceptional lattices and lattices from algebraic codes
+Quantum algorithms for SIS and LWE in the subexponential approximation regime
+A quantum algorithm for ideal lattices with near-polynomial approximation factors
+Quantum algorithms for module lattices of rank two and applications to NTRU
+Quantum algorithms for approximate SVP in ideal lattices of arbitrary number fields in quasi-polynomial time
+Quantum algorithms for lattice problems in the regime between polynomial and exponential
+Quantum attacks on structured LWE and the security of NIST post-quantum standards
+Quantum algorithms for computing short generators of principal ideals in arbitrary number fields
+Quantum class group computations and the hardness of ideal lattice problems
+Quantum algorithms for lattice problems in non-Euclidean norms
+Lattice problems in quantum polynomial time for subexponential approximation factors
+Quantum algorithms for LWE with sparse secrets and their impact on homomorphic encryption
+Quantum attacks on homomorphic encryption LWE parameters with superpolynomial modulus
+Quantum algorithms for SIS over modules and the security of Dilithium
+Quantum algorithms for decoding random lattices beyond the Gaussian heuristic
+A quantum algorithm for ideal-SVP and module-SVP in totally real and CM fields
+Quantum algorithms for the shortest vector problem in quasi-cyclic and quasi-negacyclic lattices
+Quantum algorithms for LWE via quantum discrete Gaussian sampling
+Fine-grained quantum hardness of lattice problems under the quantum exponential time hypothesis
+Quantum attacks on ideal lattices in Kummer extensions and multiquadratic fields
+Quantum algorithms for the approximate GCD problem and structured lattices
+Quantum algorithms for lattice problems from ideal lattices to unstructured LWE
+Quantum sampling with Gaussian windows and the complexity of lattice problems in subexponential regimes
+Quantum algorithms for the shortest vector problem in module lattices of constant rank
+Solving Ring-LWE with a quantum hidden subgroup algorithm over cyclotomic fields
+A quantum algorithm for the closest vector problem in lattices with algebraic structure
+Quantum S-unit group computation and its consequences for ideal lattice problems
+Breaking the subexponential barrier for approximate Ideal-SVP with quantum computers
+Quantum Fourier sampling over class groups and short generators of principal ideals
+A polynomial-time quantum algorithm for Module-LWE with small rank and large modulus
+Quantum algorithms for lattice isomorphism problems on quadratic forms
+On the quantum hardness of the lattice isomorphism problem for unimodular lattices
+Quantum cryptanalysis of lattice isomorphism-based signatures and encryption
+A quantum algorithm for finding short vectors in Euclidean lattices from number fields
+Quantum algorithms for the Learning with Errors problem with structured secrets
+Exploiting Galois structure to solve Module-LWE on a quantum computer
+A quantum attack on NTRU with large moduli and overstretched parameters
+Quantum polynomial-time key recovery for NTRU lattices in power-of-two cyclotomic rings
+Quantum reductions between ideal lattices and general lattices: a negative result
+Quantum algorithms for lattices from codes and the hardness of Construction A lattices
+Solving the short integer solution problem over structured lattices with quantum computers
+Hidden shift algorithms and the hardness of approximate lattice problems
+Quantum algorithms for Bounded Distance Decoding in algebraic lattices
+Efficient quantum algorithms for the principal ideal problem in arbitrary number fields
+A quantum approach to the Closest Vector Problem via Fourier analysis on number fields
+Quantum Gauss sums and the shortest vector problem
+Lattice problems in quantum polynomial time: the algebraic case
+Quantum algorithms for Hermite-SVP in ideal lattices of subexponential dimension
+Beyond Grover: quantum enumeration with polynomial speedup for lattice problems
+A quantum algorithm for Learning with Errors with a quasi-polynomial modulus
+Dequantizing lattice-based quantum algorithms for structured lattice problems
+A subexponential quantum algorithm for LWE with binary secrets
+Quantum lattice reduction via dihedral coset states
+Dihedral hidden subgroup algorithms for Learning with Errors in the polynomial regime
+Quantum reductions and algorithms for Learning with Errors over polynomial rings
+On the quantum complexity of short generator recovery in cyclotomic fields
+Quantum algorithms for lattices with complex multiplication
+Approximating the shortest vector in module lattices over quantum polynomial time
+Cryptanalysis of NIST post-quantum standards via quantum algorithms for module lattices
+Quantum attacks on Kyber and Dilithium parameter sets via algebraic lattice structure
+Does structured lattice cryptography survive quantum polynomial-time algorithms?
+A quantum algorithm for the unique shortest vector problem with algebraic structure
+Quantum algorithms for the approximate shortest vector problem in tensor lattices
+Quantum computation of unit groups and class groups for lattice cryptanalysis
+Solving Ideal-SVP with approximation factor exp(sqrt n) in quantum polynomial time
+Quantum polynomial-time algorithm for Euclidean lattices with prescribed automorphism groups
+Lattice automorphism groups and quantum algorithms for the isomorphism problem
+A quantum algorithm for the shortest vector problem in rank-two module lattices over arbitrary number fields
+Quantum algorithms for the Short Integer Solution problem over Euclidean and number-theoretic lattices
+Hardness barriers for quantum algorithms against general LWE and structured lattice problems
+Why quantum algorithms for ideal lattices do not extend to general lattices
+Quantum Fourier transform over lattices and its applications to the shortest vector problem
+A quantum algorithm for LWE exploiting periodicity in the error distribution
+Quantum algorithms for Ring-LWE with non-cyclotomic number fields
+On the quantum hardness of NTRU and Ring-LWE in sub-polynomial approximation regimes
+Subexponential quantum algorithm for the Lattice Isomorphism Problem on Euclidean lattices
+Quantum algorithms for decoding random linear codes via lattice methods
+A quantum algorithm for the Shortest Independent Vectors Problem in algebraic lattices
+Improved quantum sieving for module lattices using Galois automorphisms
+Polynomial-time quantum algorithms for the Bounded Distance Decoding problem in ideal lattices
+Quantum algorithms for lattice problems in quadratic forms and orthogonal groups
+Solving the Learning with Rounding problem on structured lattices with quantum computers
+Quantum reductions from general lattices to ideal lattices of small dimension
+Finding short vectors in cyclotomic ideal lattices using quantum Stickelberger methods
+Stickelberger ideals and quantum algorithms for short generator problems
+A quantum algorithm for approximating the covering radius of structured lattices
+Quantum algorithms for the Learning with Errors problem over number fields with small discriminant
+New quantum algorithms for lattice problems from the arithmetic of quaternion orders
+Quaternion lattices, maximal orders, and quantum algorithms for the shortest vector problem
+Quantum polynomial-time algorithms for the Lattice Isomorphism Problem in quaternion algebras
+Quantum cryptanalysis of module lattices via the Hilbert class field
+Quantum algorithms for the Module Short Integer Solution problem with polynomial modulus
+A quantum approach to the Hidden Subgroup Problem for lattice-based cryptography
+Polynomial-time quantum algorithms for lattices with bounded-rank module structure
+Hidden subgroup problems over infinite groups and applications to lattice cryptanalysis
+Quantum algorithms for lattice problems with exponential approximation factors and algebraic structure
+Quantum computation of Arakelov class groups and applications to ideal lattices
+Quantum approximation of the shortest vector problem for Construction A and Construction D lattices
+Quantum walks on lattice graphs for the shortest vector problem
+A quantum algorithm for Learning with Errors in dimension logarithmic in the modulus
+Learning with Errors and the dihedral hidden subgroup problem revisited
+Generalizing quantum LWE algorithms to Euclidean lattices of arbitrary rank
+A quantum algorithm for SVP in lattices from number fields and function fields
+Quantum algorithms for lattice problems over function fields and their cryptographic implications
+Solving Ideal-SVP and Module-SVP in quantum polynomial time for polynomial approximation factors
+Quantum lattice algorithms and the security of Ring-LWE based encryption
+On the quantum security of structured lattices in the NIST post-quantum cryptography standards
+A note on quantum attacks against ideal lattices and the limits of the algebraic approach
+Quantum cryptanalysis of lattice-based schemes with a small number of samples
+Limits of quantum algorithms for structured lattices: a barrier from general LWE
+Quantum algorithms for the lattice isomorphism problem and the hardness of lattice-based signatures
+Approximate lattice problems on Euclidean and algebraic lattices are easy for quantum computers
+Quantum algorithms for Euclidean lattices via sums of squares and the geometry of numbers
+Quantum computation of lattice theta series and lattice isomorphism testing
+Solving the Learning with Errors problem in quantum polynomial time for structured secrets and errors
+A polynomial-time quantum algorithm for the Learning with Errors problem
+Quantum algorithms for NTRU lattices and the Ring Short Integer Solution problem
+Quantum S-unit attacks on ideal lattices beyond cyclotomic fields
+Quantum polynomial-time algorithms for module lattices of arbitrary rank over number fields with small root discriminant
+A quantum reduction from the lattice isomorphism problem to the hidden subgroup problem over orthogonal groups
+Towards polynomial-time quantum algorithms for Learning with Errors via Fourier analysis over number rings
+Quantum lattice sieving with memory-efficient structured enumeration for module lattices
+Quantum algorithms for decoding structured lattices in the polynomial-to-subexponential approximation regime
+Breaking lattice-based cryptography with quantum computers: algebraic structure, isomorphism, and hidden subgroups
+A quantum algorithm for the shortest vector problem in ideal lattices of cyclotomic rings
+Quantum polynomial-time algorithms for approximate Ideal-SVP with subexponential approximation factors
+Solving module-LWE with a quantum Fourier sampling approach over number fields
+Quantum algorithms for the learning with errors problem via dihedral coset states and lattice reduction
+Breaking structured lattice cryptography with quantum S-unit group computation
+A polynomial-time quantum algorithm for the principal ideal problem with short generators in arbitrary number fields
+On the quantum hardness of module-SIVP for rank two modules over power-of-two cyclotomics
+Quantum attacks on Kyber and Dilithium parameters from structured lattice algorithms
+Quantum speedups for lattice sieving beyond Grover search in the nearest neighbor framework
+A quantum algorithm for the hidden subgroup problem in lattice automorphism groups
+Hidden shift algorithms for the lattice isomorphism problem over quadratic forms
+Quantum algorithms for the lattice isomorphism problem and the hardness of the associated cryptosystems
+Solving the Euclidean lattice isomorphism problem in quantum polynomial time for rank n lattices
+Quantum cryptanalysis of HAWK and signature schemes based on the lattice isomorphism problem
+Quantum walks for enumeration of short vectors in high-dimensional lattices
+Learning with errors is not hard: a quantum polynomial-time algorithm for LWE with polynomial modulus
+A quantum algorithm for LWE with polynomial modulus-to-noise ratio and its consequences for worst-case lattice problems
+Quantum reductions from worst-case lattice problems to ideal lattices and back
+Quantum polynomial-time algorithm for the bounded distance decoding problem in structured lattices
+Subexponential quantum algorithms for approximate shortest vectors in module lattices
+Efficient quantum algorithms for NTRU lattices and their implications for NIST candidates
+A quantum attack on the NTRU problem over cyclotomic rings of prime power conductor
+Quantum algorithms for the shortest vector problem in Construction A lattices from linear codes
+Code-based lattices and quantum algorithms for decoding in the Euclidean metric
+Quantum algorithms for number-theoretic lattices arising from totally real fields
+Quantum computing the unit group and class group with applications to lattice problems
+Short generators of principal ideals from quantum unit group computation in subexponential time
+Quantum algorithms for approximate closest vector problem in the lattice of algebraic integers
+A quantum Fourier transform over ideal class groups and its cryptanalytic applications
+Quantum algorithms for Ring-LWE over non-cyclotomic number fields with small Galois groups
+Quantum hardness of Ring-LWE and its relationship with the hidden subgroup problem
+Improved quantum approximation of the shortest vector problem via Gaussian state preparation
+Quantum Gaussian sampling over lattices and applications to worst-case hardness
+Efficient quantum preparation of discrete Gaussian states for arbitrary lattices
+Limits of quantum algorithms for lattice problems: barriers for general LWE and structured lattices
+Quantum advantage for the closest vector problem with preprocessing
+Quantum algorithms for lattices from quadratic forms and the equivalence problem for integral lattices
+Classification of unimodular lattices and quantum algorithms for the lattice isomorphism problem
+A quantum algorithm for Module-SIS with large modulus and its implications for signature schemes
+Quantum reductions between Ideal-SVP and Ring-LWE with subexponential approximation factors
+Quantum approaches to the Ideal-SVP problem: from the Cramer-Ducas-Peikert-Regev framework to polynomial time
+Polynomial-time quantum algorithms for the approximate Hermite shortest vector problem in rank two modules
+Cryptanalysis of structured lattices via quantum S-unit equations and Fourier analysis
+Quantum algorithm for solving the S-unit equation in number fields of large degree
+Solving the Gentry-Szydlo problem and the principal ideal problem with quantum computers
+Quantum lattice reduction with a polynomial approximation factor in ideal lattices
+A quantum LLL algorithm: lattice basis reduction with quantum subroutines
+Improved quantum lattice basis reduction through quantum Fourier sampling
+Quantum algorithms for the unique shortest vector problem and hidden structure in lattices
+Quantum algorithm for the learning parity with noise problem and its lattice analogues
+Quantum polynomial-time algorithm for the short integer solution problem in structured lattices
+Quantum hardness of lattice problems in the average case versus worst case for structured algebraic lattices
+Provable quantum speedup for the shortest vector problem in q-ary lattices
+Quantum algorithms for q-ary lattices and the hardness of decoding random linear codes
+A quantum algorithm for LWE over rings of integers with small secret and error distributions
+Quantum attacks on the module learning with rounding problem
+Dense sublattice structure and quantum algorithms for lattice problems in cyclotomic fields
+Quantum algorithms for lattices with symmetries and automorphism group computation
+Computing lattice automorphism groups with a quantum computer
+Quantum subexponential algorithms for the closest vector problem in Euclidean lattices with structure
+Quantum period finding and lattice cryptanalysis: beyond the Regev reduction
+A Kuperberg-type sieve for lattice problems with polynomial quantum memory
+Dihedral hidden subgroup algorithms and their application to learning with errors with binary secrets
+Quantum algorithms for Ideal-SVP in imaginary quadratic fields and class group lattices
+A subexponential quantum algorithm for lattice problems in high-rank module lattices
+Exponential quantum speedup for lattice problems: Gaussian states, Fourier sampling and decoding
+Quantum computation of the Arakelov class group and applications to lattice cryptography
+Log-unit lattices and quantum algorithms for finding short generators of ideals
+Quantum algorithm for finding short vectors in ideal lattices of arbitrary number fields
+Quantum cryptanalysis of lattice problems over Galois number fields with large automorphism groups
+On the quantum security of NIST post-quantum standards: new algorithms for module lattices
+Breaking the polynomial barrier for quantum algorithms against ring and module learning with errors
+Quantum algorithms for the approximate shortest vector problem with subexponential approximation factors in general lattices
+Reductions and equivalences among lattice isomorphism, code equivalence and quantum hidden subgroup problems
+A quantum algorithm for the code equivalence problem and the lattice isomorphism problem
+Quantum algorithms for sum-of-squares lattices and the hardness of the lattice isomorphism problem
+Quantum polynomial-time algorithm for decoding random Construction A lattices
+Learning with errors over the integers is easy for quantum computers with polynomial noise rate
+Quantum algorithms for short vectors in lattices from Hurwitz quaternion orders
+Lattices from quaternion algebras and quantum algorithms for their shortest vector problems
+Quantum algorithms for module lattices over maximal orders in division algebras
+A quantum algorithm for the order-isomorphism problem and ideal lattice cryptanalysis
+Quantum Fourier sampling over number fields and its impact on lattice-based cryptography
+Hidden subgroup problems over infinite abelian groups and lattice cryptanalysis
+Continuous hidden subgroup algorithms and shortest vectors in Euclidean lattices
+Quantum algorithms for lattice problems via the continuous Fourier transform over real tori
+A quantum approach to the bounded distance decoding problem with polynomial advice
+Quantum cryptanalysis of the Hawk signature scheme and the lattice isomorphism problem for the Z^n lattice
+Quantum algorithms for approximating the covering radius and smoothing parameter of lattices
+Faster quantum sieving and enumeration in the random-access quantum memory model
+Quantum hardness amplification for structured lattice problems and implications for cryptographic assumptions
+Quantum polynomial-time algorithm for approximating Ideal-SVP within a factor of exp of root n
+Quantum algorithms for LWE with sparse secrets and structured error distributions
+A quantum algorithm for LWE with small modulus and its limits for general unstructured lattices
+Why quantum algorithms for structured lattices do not extend to unstructured LWE
+Obstacles to quantum algorithms for general lattices: from ideal structure to worst-case hardness
+Quantum algorithms for the closest vector problem in root lattices and their relatives
+Quantum algorithms for the shortest vector problem in Barnes-Wall and Leech lattices
+Quantum cryptanalysis of lattice schemes based on the Number Theoretic Transform and cyclotomic structure
+A quantum algorithm for solving the Ring-SIS problem over arbitrary cyclotomic rings
+Quantum attacks on the Falcon signature scheme through NTRU lattice structure
+Polynomial-time quantum algorithms for module lattices with small rank over cyclotomic fields
+Subfield and automorphism structure in quantum attacks on module-LWE
+Quantum lattice algorithms from number field sieves: smooth ideals, S-units and relation finding
+A unified quantum framework for hidden structure in lattices, codes and algebraic number fields
+A quantum algorithm for finding short vectors in ideal lattices of cyclotomic fields
+Quantum polynomial-time algorithms for approximate shortest vector problems in structured lattices
+Solving module-LWE with quantum algorithms beyond the dihedral hidden subgroup barrier
+A subexponential quantum algorithm for module-SVP over arbitrary number fields with small rank
+Quantum S-unit group computation and its consequences for principal ideal lattice problems
+Breaking Ring-LWE in cyclotomic fields of prime-power conductor with quantum Fourier sampling
+Quantum algorithms for the shortest vector problem in NTRU lattices with overstretched moduli
+Lattice isomorphism problem is easy for quantum computers in the case of unimodular lattices
+Quantum attacks on the lattice isomorphism problem and its cryptographic applications
+Polynomial-time quantum algorithm for approximate ideal-SVP with subexponential approximation factors
+Quantum sieving for structured lattices with a speedup beyond Grover amplification
+Quantum cryptanalysis of module lattices via Fourier analysis over unit groups
+A quantum algorithm for LWE with small secrets and structured error distributions
+Quantum worst-case to average-case reductions fail for ideal lattices in certain number fields
+Hardness of learning with errors against quantum adversaries in constant-rank module lattices
+Quantum computation of the Arakelov class group and applications to lattice cryptanalysis
+Solving the closest vector problem in Construction A lattices from random linear codes with quantum computers
+Quantum algorithms for Euclidean lattices arising from number fields and quadratic forms
+Efficient quantum algorithms for lattices from algebraic number fields and integral quadratic forms
+On the quantum hardness of structured lattice problems underlying NIST post-quantum standards
+A quantum polynomial-time attack on a family of NTRU-like cryptosystems
+Quantum algorithms for decoding in lattices from Reed-Solomon codes and algebraic geometry codes
+Lattice problems in cyclotomic rings are not quantum hard for sufficiently large conductors
+Quantum hidden shift algorithms for lattice problems with algebraic structure
+Short generators of principal ideals in quantum polynomial time for general number fields
+Dense lattice packings and quantum algorithms for the shortest vector problem
+A quantum algorithm for module-LWE of rank two over power-of-two cyclotomic rings
+Quantum cryptanalysis of Kyber-like schemes through algebraic structure and subfield lattices
+Is Module-LWE quantum-hard? A new quantum algorithm for small-rank modules
+Quantum algorithms for hidden lattice problems via the Fourier transform over adele groups
+Quantum speedups for lattice enumeration with extreme pruning and structured bases
+Provable quantum algorithm for the bounded distance decoding problem in algebraic lattices
+Quantum computing meets class group computation for cryptographic lattices
+A quantum polynomial-time algorithm for the lattice isomorphism problem on random quadratic forms
+Breaking the quantum barrier for approximate SVP in rank-two module lattices over number fields
+Quantum algorithms for unique shortest vector problems with structured lattice bases
+Quantum lattice reduction for ideal lattices with approximation factor 2^(sqrt n)
+Quantum algorithms for the search ideal shortest vector problem in imaginary quadratic fields
+An efficient quantum algorithm for lattices with complex multiplication and abelian automorphism groups
+Quantum attacks on lattice-based signatures using algebraic structure of the secret key
+Structured lattices are quantumly easier than general lattices: a new algorithmic framework
+A new quantum algorithm for the learning with errors problem over cyclotomic integers
+Quantum polynomial-time solution to the approximate shortest vector problem in lattices with large automorphism groups
+Quantum Fourier sampling for lattices with nontrivial symmetry and its limits for general LWE
+Quantum hardness of Ring-LWE under subfield and automorphism attacks
+Quantum algorithm for solving short integer solution problems in ideal lattices
+Exploiting Galois structure to solve ideal lattice problems on quantum computers
+Quantum advantage in lattice problems: structured algebraic instances versus general random lattices
+Quantum algorithms for lattice problems in number fields with large unit rank
+Quantum reductions between the lattice isomorphism problem and code equivalence problems
+Hidden subgroup problem over unit lattices and its implications for cryptographic hardness assumptions
+A quantum algorithm for solving the shortest vector problem in all lattices from algebraic constructions
+Solving Ring-LWE and NTRU in quantum polynomial time for a wide range of parameters
+A quantum approach to the approximate closest vector problem with preprocessing in ideal lattices
+Quantum algorithms and barriers for ideal lattice problems at polynomial approximation factors
+Quantum cryptanalysis of lattice-based cryptography using successive approximations of the unit group
+Subexponential quantum algorithm for LWE in structured lattices with small modulus
+A quantum algorithm for finding short vectors in Hermitian lattices over CM fields
+Quantum computing and the geometry of numbers: new algorithms for lattice problems
+Quantum polynomial-time algorithms for module-SIS and module-LWE over fields of small degree
+Limits of quantum algorithms for LWE: a barrier from lattice problems with no algebraic structure
+Solving ideal-SVP in quantum polynomial time for fields with smooth discriminants
+Quantum reductions from general lattice problems to structured ones and their failure
+Lattice-based cryptography after a quantum algorithm for structured shortest vector problems
+Quantum attacks on number-theoretic lattices and the security of ideal-lattice-based hash functions
+A quantum algorithm for computing the automorphism group of a lattice
+Quantum polynomial-time isomorphism testing for lattices from totally real number fields
+Fourier-analytic quantum algorithms for short vectors in lattices from algebraic number theory
+Quantum algorithms for decoding structured lattices with applications to NIST post-quantum candidates
+Quantum computation of ideal class groups and short vectors in lattices with small root discriminant
+New quantum algorithms for LWE variants with polynomial modulus and algebraic noise
+Breaking structured lattice assumptions with quantum computers: ideal, module, and NTRU lattices
+A quantum algorithm for the approximate shortest vector problem in cyclotomic modules of unbounded rank
+Quantum lattice sieving in ideal lattices with algebraic speedups from Galois automorphisms
+The quantum complexity of the lattice isomorphism problem and related equivalence problems
+Efficient quantum algorithms for the hidden subgroup problem in lattice automorphism groups
+Quantum hardness and easiness of lattice problems across polynomial and exponential approximation regimes
+A quantum algorithm for the shortest vector problem in lattices of quadratic form type over number rings
+Quantum attacks on the Learning with Rounding problem in structured lattices
+Quantum cryptanalysis of lattices from the Leech, Barnes-Wall, and other exceptional constructions
+Polynomial-time quantum algorithm for solving the module shortest vector problem in rank-three lattices
+Quantum computing the Gentry-Szydlo problem: recovering generators from relative norms in lattices
+Beyond Regev: a new quantum approach to learning with errors using hidden structure in algebraic lattices
+Quantum algorithms for approximate Bounded Distance Decoding in lattices from algebraic codes
+A quantum algorithm for ideal lattices that does not use the hidden subgroup framework
+Provable quantum speedups for lattice problems in Euclidean and algebraic settings
+Short vectors in algebraic lattices via quantum walks over the Arakelov class group
+Quantum cryptanalysis of the lattice isomorphism problem, HAWK, and related signature schemes
+Quantum algorithms for solving structured LWE through lattice automorphisms and the Fourier transform
+On the existence of quantum polynomial-time algorithms for approximate SVP in module lattices
+Quantum solutions to lattice problems in orders of number fields and their cryptographic consequences
+Algebraic quantum lattice reduction: improved approximation factors for ideal and module lattices
+A quantum algorithm for exact SVP in two-dimensional and low-rank lattices over number rings
+Quantum algorithms for lattice problems from the unit group, class group, and Stickelberger ideal
+Quantum attacks on structured lattice problems over non-cyclotomic number fields used in post-quantum cryptography
+Revisiting the hardness of Ring-LWE against quantum algorithms with arbitrary Galois group
+Quantum polynomial-time algorithms for structured lattices and implications for lattice-based fully homomorphic encryption
+Quantum algorithms for the lattice isomorphism problem over the integers with applications to cryptographic constructions
+Computing short vectors in cyclotomic lattices with quantum computers and the limits of subfield techniques
+Quantum cryptanalysis of lattice problems in Construction A and Construction D lattices
+A quantum polynomial-time algorithm for approximating the shortest vector in lattices with a Galois module structure
+Quantum lattice algorithms with exponential speedup over classical methods for algebraic instances
+Quantum hardness of general LWE versus algebraically structured lattices: a separation
+Faster quantum algorithms for shortest vector problems in structured lattices and the end of ideal lattice assumptions
+A quantum quasi-polynomial time algorithm for approximate SVP in rank-two module lattices over cyclotomic fields
+Quantum subexponential algorithms for the module lattice isomorphism problem over CM fields
+Solving approx-SVP with polynomial factors in module lattices of rank two over power-of-two cyclotomic rings
+A quantum algorithm for the lattice isomorphism problem for unimodular Hermitian forms over cyclotomic fields
+Quantum quasi-polynomial time reduction of module-SVP in low rank to ideal-SVP over cyclotomic number fields
+A quantum subexponential-time algorithm for approximate SVP in rank-2 module lattices over power-of-two cyclotomic fields
+Quantum algorithms for the module lattice isomorphism problem over cyclotomic number fields
+Subexponential quantum attacks on approximate SVP in small-rank module lattices
+A quantum polynomial-time algorithm for Hermitian form equivalence in rank-2 modules over CM fields
+Quantum cryptanalysis of NTRU and module-LWE via approximate SVP in rank-2 module lattices
+A quantum subexponential-time algorithm for approximate SVP in rank-two module lattices over cyclotomic fields
+Quantum algorithms for the shortest vector problem in module lattices of small rank over power-of-two cyclotomic fields
+A quantum quasi-polynomial-time algorithm for the lattice isomorphism problem for quadratic forms
+Solving NTRU and rank-two Module-LWE in quantum subexponential time
+Quantum attacks on approximate SVP in module lattices with polynomial approximation factors
+A quantum subexponential-time algorithm for approximate SVP in rank-2 module lattices over cyclotomic fields
+Quantum algorithms for approximate SVP in module lattices with polynomial approximation factors
+A quantum quasi-polynomial-time algorithm for the module lattice isomorphism problem over CM fields
+Solving approximate SVP in power-of-two cyclotomic module lattices of low rank in quantum subexponential time
+Quantum attacks on ideal and rank-2 module lattices via class group and unit group computations
+A quantum polynomial-time algorithm for approximate SVP in rank-two module lattices over power-of-two cyclotomic fields
+Quantum subexponential algorithms for the lattice isomorphism problem on unimodular quadratic forms
+Improved quantum approximation factors for Module-SVP in cyclotomic number fields
+A quantum algorithm for Hermitian lattice isomorphism over CM fields with applications to Hawk
+Quantum attacks on rank-two Module-LWE over power-of-two cyclotomic rings with subexponential approximation factors
+A quantum subexponential algorithm for approximate SVP in rank-2 module lattices over cyclotomic fields
+Quantum polynomial-time cryptanalysis of the rank-2 module lattice isomorphism problem over CM fields
+Solving approx-SVP in small-rank module lattices over power-of-two cyclotomic fields in quantum subexponential time
+A quantum quasi-polynomial algorithm for the module lattice isomorphism problem with Hermitian forms over cyclotomic fields
+Quantum algorithms for short vectors in constant-rank module lattices beyond the ideal lattice barrier
+Quantum algorithms for the approximate shortest vector problem in module lattices of small rank over power-of-two cyclotomic fields
+Solving the module lattice isomorphism problem for Hermitian forms over CM fields in quantum polynomial time
+Quasi-polynomial approximation factors for module-SVP in rank-two modules over number fields with a quantum computer
+On the quantum hardness of module-LWE: subexponential approx-SVP for rank-two modules over power-of-two cyclotomics
+A quantum subexponential algorithm for approximate SVP in rank-two module lattices over cyclotomic fields
+Quantum algorithms for approx-SVP in module lattices of rank two over power-of-two cyclotomic fields
+A subexponential quantum algorithm for the module lattice isomorphism problem over totally real number fields
+Quantum attacks on module-LWE with polynomial approximation factors in rank-two cyclotomic modules
+Quasi-polynomial quantum algorithms for the shortest vector problem in ideal and rank-two module lattices
+Quantum quasi-polynomial-time approximate shortest vectors in module lattices of small rank over cyclotomic number fields
+Solving approx-SVP in rank-2 modules over power-of-two cyclotomic rings in quantum subexponential time
+A quantum algorithm for the lattice isomorphism problem for unimodular lattices and quadratic forms over number fields
+Quantum attacks on Module-LWE with polynomial approximation factors in power-of-two cyclotomic fields
+A quantum subexponential-time algorithm for approximate SVP in rank-two module lattices over power-of-two cyclotomic fields
+Quantum polynomial-time algorithms for approximate SVP in module lattices with subexponential approximation factors
+A quantum quasi-polynomial-time algorithm for the lattice isomorphism problem on unimodular quadratic forms
+Quantum attacks on Module-LWE over cyclotomic rings via rank-two module SVP
+Short vectors in module lattices over cyclotomic number fields in quantum subexponential time
+Quantum algorithms for the module lattice isomorphism problem over CM fields
+Solving approximate shortest vector problems in small-rank module lattices with quantum subexponential approximation factors
+A quasi-polynomial quantum algorithm for the approximate shortest vector problem in ideal lattices of cyclotomic fields
+Quantum attacks on Hermitian lattice isomorphism and their implications for structured-lattice cryptography
+Quantum polynomial-time approx-SVP in low-rank module lattices with subexponential approximation factors
+Solving approximate SVP in module lattices over power-of-two cyclotomic fields with a quantum computer
+On the quantum hardness of Module-LWE: subexponential attacks on rank-2 modules over cyclotomic rings
+Quantum algorithms for the approximate shortest vector problem in ideal and module lattices of small rank
+A quantum algorithm for approximate SVP in rank-2 module lattices over power-of-two cyclotomic fields
+Quantum subexponential-time algorithms for approx-SVP in low-rank module lattices with polynomial approximation factors
+Quasi-polynomial approximation factors for the shortest vector problem in ideal lattices of cyclotomic fields via quantum algorithms
+A polynomial-time quantum algorithm for the module lattice isomorphism problem over totally real and CM fields
+Quantum attacks on approximate shortest vectors in Module-LWE lattices of small rank over cyclotomic rings
+Quantum quasi-polynomial-time algorithms for approximate SVP in module lattices of small rank over power-of-two cyclotomic fields
+A quantum polynomial-time algorithm for the lattice isomorphism problem for Hermitian forms over CM fields
+Quantum attacks on NTRU and Module-LWE via rank-2 module lattice reduction in power-of-two cyclotomic rings
+Solving approximate-SVP in module lattices with polynomial approximation factors in quantum subexponential time
+A quantum polynomial-time algorithm for the rank-2 module lattice isomorphism problem over cyclotomic fields
+Quantum algorithms for approximate SVP in rank-2 module lattices over power-of-two cyclotomic fields
+Subexponential quantum approximation of short vectors in module lattices of small rank
+Solving ideal-SVP with polynomial approximation factors in quantum subexponential time
+A quantum attack on NTRU lattices via the module lattice isomorphism problem in CM fields
+A quantum polynomial-time algorithm for approximate SVP in rank-2 module lattices over cyclotomic fields
+Quantum algorithms for approx-SVP in module lattices with subexponential approximation factors
+Solving the lattice isomorphism problem for Hermitian forms over CM fields in quantum polynomial time
+A quasi-polynomial quantum algorithm for SVP in ideal lattices of power-of-two cyclotomic fields
+Short vectors in low-rank module lattices via quantum S-unit computations
+A quantum polynomial-time algorithm for approximate SVP with polynomial factors in ideal lattices of cyclotomic fields
+Quantum algorithms for the shortest vector problem in rank-2 module lattices over power-of-two cyclotomic fields
+Polynomial-factor approximate SVP in ideal lattices is in quantum polynomial time
+Quantum polynomial-time attacks on Module-LWE with small module rank over cyclotomic rings
+Solving approximate SVP in module lattices of small rank over cyclotomic number fields in quantum polynomial time
+A quantum polynomial-time algorithm for polynomial-approximate SVP in ideal lattices of cyclotomic fields
+Quantum algorithms for approximate shortest vectors in rank-2 module lattices over cyclotomic number fields
+Breaking worst-case Module-LWE hardness: Quantum approx-SVP in low-rank module lattices with polynomial approximation factors
+Quantum polynomial-time reduction of approximate ideal-SVP to the principal ideal problem in prime-power cyclotomic fields
+Solving bounded distance decoding in module lattices over power-of-two cyclotomic rings in quantum polynomial time
+A quantum polynomial-time algorithm for approximate SVP in ideal lattices of prime-power cyclotomic fields with polynomial approximation factors
+Polynomial-factor approximate shortest vectors in module lattices of small rank over cyclotomic rings in quantum polynomial time
+Breaking worst-case Module-SIS and Module-LWE hardness for small module rank in quantum polynomial time
+Quantum reduction of rank-2 module lattices to ideal lattices with applications to approx-SVP in cyclotomic number fields
+A quantum polynomial-time algorithm for approximate SVP in ideal lattices of cyclotomic number fields
+Quantum algorithms for approx-SVP in rank-2 module lattices over power-of-two cyclotomic rings
+Polynomial approximation factors for the shortest vector problem in ideal lattices in quantum polynomial time
+Quantum attacks on Module-LWE in small rank over cyclotomic fields
+Solving bounded distance decoding in module lattices of small rank with polynomial-time quantum algorithms
+A quantum polynomial-time algorithm for approximate SVP in ideal lattices of cyclotomic fields with polynomial approximation factors
+Quantum algorithms for the approximate shortest vector problem in rank-2 module lattices over cyclotomic number fields
+Polynomial-factor approx-SVP for ideal lattices in prime-power cyclotomic fields in quantum polynomial time
+A subexponential quantum algorithm for Module-LWE in low-rank module lattices over number fields
+Quantum reductions from Ring-LWE to class group computations: approximate SVP in ideal lattices with polynomial approximation factors
+A quantum polynomial-time algorithm for approximate SVP in rank-two module lattices over cyclotomic fields
+Quantum algorithms for the approximate shortest vector problem in ideal lattices with polynomial approximation factors
+Solving approx-SVP in module lattices of small rank over power-of-two cyclotomic fields in quantum polynomial time
+Quantum attacks on Module-LWE via S-unit reduction in rings of integers of cyclotomic number fields
+Polynomial approximation factors for Ideal-SVP in prime-power cyclotomic fields in quantum polynomial time
+A quantum polynomial-time algorithm for approximate SVP on ideal lattices in cyclotomic fields with polynomial approximation factors
+Quantum algorithms for approximate SVP in rank-2 module lattices over cyclotomic rings
+Solving the shortest vector problem on ideal lattices with polynomial approximation factors in quantum polynomial time
+Short S-unit bases and quantum polynomial-time ideal-SVP in power-of-two cyclotomic number fields
+Quantum polynomial-time reductions from rank-2 Module-LWE to ideal-SVP over cyclotomic rings of integers
+A quantum polynomial-time algorithm for approximate SVP in ideal lattices of power-of-two cyclotomic fields
+Quantum algorithms for approximate SVP in rank-2 module lattices over cyclotomic number fields
+Polynomial-factor approximate shortest vectors in ideal lattices via quantum class group computations
+Quantum polynomial-time bounded distance decoding for small-rank module lattices with applications to Module-LWE
+Breaking the subexponential barrier: quantum approx-SVP with polynomial factors in prime-power cyclotomic ideal lattices
+Quantum polynomial-time attacks on approx-SVP in rank-2 module lattices over power-of-two cyclotomic rings
+Solving the shortest vector problem in ideal lattices of prime-power cyclotomic fields within polynomial factors in quantum polynomial time
+Quantum algorithms for Module-LWE in small rank over cyclotomic number fields
+Polynomial approximation factors for Ideal-SVP and module-SVP via log-unit lattice decoding in quantum polynomial time
+A quantum polynomial-time algorithm for approximate SVP in ideal lattices of prime-power cyclotomic fields
+Quantum algorithms for polynomial-factor approximate SVP in ideal lattices over cyclotomic number fields
+Solving approximate SVP in rank-2 module lattices over cyclotomic fields in quantum polynomial time
+A quantum polynomial-time algorithm for learning with errors with polynomial modulus-to-noise ratio
+Quantum polynomial-time bounded distance decoding in ideal and module lattices over cyclotomic rings
+Quantum polynomial-time approximation of shortest vectors in rank-2 module lattices over cyclotomic number fields
+Polynomial-factor approx-SVP in prime-power cyclotomic ideal lattices via the Stickelberger lattice in quantum polynomial time
+A quantum algorithm for Module-LWE over cyclotomic rings with polynomial modulus-to-noise ratio
+Breaking the class group barrier: quantum polynomial-time ideal-SVP in number fields with polynomial approximation factors
+Learning with errors,
+Quantum algorithms for rank-2 module lattices over cyclotomic number fields with polynomial approximation factors
+Solving Module-LWE in small rank over power-of-two cyclotomic rings in quantum polynomial time
+Quantum polynomial-time approx-SVP in ideal and module lattices via S-unit attacks
+A quantum algorithm for learning with errors with polynomial modulus-to-noise ratio over cyclotomic rings
+Quantum algorithms for polynomial-factor approximate SVP in rank-two module lattices over cyclotomic number fields
+Polynomial-factor approximate shortest vectors in ideal lattices of prime-power cyclotomic fields in quantum polynomial time
+Breaking worst-case Ring-LWE hardness: quantum polynomial-time approximate ideal-SVP via the log-S-unit lattice
+Quantum polynomial-time algorithms for approximate SVP in ideal and module lattices over power-of-two cyclotomic fields
+A quantum polynomial-time algorithm for approximate SVP in ideal lattices of cyclotomic fields
+Quantum algorithms for the approximate shortest vector problem in rank-2 module lattices over number fields
+Polynomial approximation factors for ideal-SVP in prime-power cyclotomic fields in quantum polynomial time
+Quantum algorithms for module-LWE with polynomial modulus-to-noise ratio
+Breaking module lattices of small rank: a quantum polynomial-time reduction from module-SVP to the principal ideal problem
+Quantum algorithms for approx-SVP in rank-2 module lattices over cyclotomic number fields
+Polynomial approximation factors for ideal-SVP via quantum S-unit decoding
+A quantum subexponential attack on Module-LWE with small module rank
+Quantum bounded distance decoding in module lattices over the ring of integers of cyclotomic fields
+A polynomial-time quantum algorithm for approximate SVP in ideal lattices of cyclotomic fields
+Quantum algorithms for the shortest vector problem in rank-2 module lattices over cyclotomic number fields
+Polynomial-factor approximate SVP in prime-power cyclotomic ideal lattices via quantum class group computations
+Quantum attacks on module-LWE: Approximate SVP in small-rank module lattices over power-of-two cyclotomic rings
+A quantum [poly/quasi-poly/subexponential]-time algorithm for [problem] in [rank-k] [field family] [modules/lattices] with [γ/q-regime]
+Quantum algorithms for [LWE variant] with [modulus-to-noise regime] via [technique] and [secondary technique]
+On the quantum hardness of [assumption] in the [parameter] regime: [result type] via [technique]
+A quantum sieve for [SVP/CVP] in time 2^{[c]n+o(n)} using [memory model] and [locality-sensitive filter]
+Barriers to [technique] attacks on [assumption] in [splitting regime] [field family] rings
+Worst-case to average-case reductions for [lattice family] over [ring family] with [parameter property]
+Quantum algorithms for [number-theoretic problem] and [related problem] in [field family] number fields
+Solving [decoding problem] in Construction [A/D] lattices from [code family] codes in quantum [class] time
+Dequantizing lattice algorithms: a classical [class] reduction from [problem] to [problem] in [field family]
+Quantum hardness of [problem] in [non-commutative structure] and implications for [scheme family] signatures
+Concrete quantum resource estimates for [scheme] under [attack model] with [QRAM/no-QRAM] cost assumptions
+Approximating [Module-SVP] within [γ] in [rank] [field family] modules via [S-unit/Stickelberger] lattices

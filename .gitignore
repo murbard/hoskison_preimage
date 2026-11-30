@@ -1,0 +1,8 @@
+_scratch_experiments/
+HANDOVER.md
+__pycache__/
+*.pyc
+*.bin
+search_preimage
+search_preimage_cpu
+fast_enum_bench
