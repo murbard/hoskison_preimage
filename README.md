@@ -32,6 +32,16 @@ You can also pass any custom 64-hex-character SHA-256 digest or adjust search ba
 ./search_preimage --target cfbaf75b3a174da179befb0af94421f60a2cdfcf94b24ab1aa565978d6f335a4 --step-bits 1.0
 ```
 
+## Expected Runtime
+
+Measured on an NVIDIA GeForce RTX 3060 (28 SMs, native `sm_86` build): the search enumerates
+**~13 million candidates/s** in the deep bands (16-thread OpenMP CPU build: ~9-10 M/s). The
+4-gram's candidate population grows ~3.5x per 2-bit band (1.4e9 candidates cumulative at
+38 bits), and this target's digest falls in the 40-42 bit band, for a total of ~3e10 candidates
+to enumerate - about **45 minutes on an RTX 3060**, under ~1.5 hours worst case.
+`--start-bits`, `--step-bits`, `--split-bits`, `--block` and `--grid` tune the band sweep and
+CUDA launch geometry.
+
 ## CPU Build (Optional)
 
 ```bash

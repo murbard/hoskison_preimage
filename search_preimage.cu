@@ -112,6 +112,7 @@ HD_INLINE void sha256_block(uint32_t st[8], const uint8_t blk[64]) {
     #else
     const uint32_t *sha_k = h_sha_k;
     #endif
+    #pragma unroll
     for (int i = 0; i < 64; i++) {
         uint32_t wi;
         if (i < 16) {
@@ -194,14 +195,14 @@ HD_INLINE uint64_t search_subtree(
     uint32_t max_cost,
     uint32_t V,
     uint32_t bm_words,
-    const TokBytes *vocab,
-    const UnigramItem *unigrams,
-    const uint32_t *bitmaps,
-    const StateRec *states,
-    const EdgeRec *edges,
+    const TokBytes * __restrict__ vocab,
+    const UnigramItem * __restrict__ unigrams,
+    const uint32_t * __restrict__ bitmaps,
+    const StateRec * __restrict__ states,
+    const EdgeRec * __restrict__ edges,
     const uint32_t target[8],
-    int *found_flag,
-    char *found_out
+    int * __restrict__ found_flag,
+    char * __restrict__ found_out
 ) {
     uint8_t buf[256];
     for (int i = 0; i < task.len; i++) buf[i] = task.bytes[i];
@@ -378,23 +379,23 @@ HD_INLINE uint64_t search_subtree(
 
 #ifdef __CUDACC__
 __global__ void search_kernel(
-    const PrefixTask *tasks,
+    const PrefixTask * __restrict__ tasks,
     uint32_t n_tasks,
-    uint32_t *next_task_idx,
+    uint32_t * __restrict__ next_task_idx,
     uint32_t min_cost,
     uint32_t max_cost,
     uint32_t V,
     uint32_t bm_words,
-    const TokBytes *vocab,
-    const UnigramItem *unigrams,
-    const uint32_t *bitmaps,
-    const StateRec *states,
-    const EdgeRec *edges,
+    const TokBytes * __restrict__ vocab,
+    const UnigramItem * __restrict__ unigrams,
+    const uint32_t * __restrict__ bitmaps,
+    const StateRec * __restrict__ states,
+    const EdgeRec * __restrict__ edges,
     uint32_t t0, uint32_t t1, uint32_t t2, uint32_t t3,
     uint32_t t4, uint32_t t5, uint32_t t6, uint32_t t7,
-    int *found_flag,
-    char *found_out,
-    unsigned long long *total_checked
+    int * __restrict__ found_flag,
+    char * __restrict__ found_out,
+    unsigned long long * __restrict__ total_checked
 ) {
     uint32_t target[8] = {t0, t1, t2, t3, t4, t5, t6, t7};
     uint64_t local_checked = 0;
@@ -439,6 +440,8 @@ int main(int argc, char **argv) {
     double max_bits = 44.0;
     double step_bits = 2.0;
     double split_bits = 14.0;
+    int block_threads = 128;
+    int grid_mult = 8;
 
     for (int i = 1; i < argc; i++) {
         if (!strcmp(argv[i], "--model") && i + 1 < argc) model_path = argv[++i];
@@ -447,6 +450,8 @@ int main(int argc, char **argv) {
         else if (!strcmp(argv[i], "--max-bits") && i + 1 < argc) max_bits = atof(argv[++i]);
         else if (!strcmp(argv[i], "--step-bits") && i + 1 < argc) step_bits = atof(argv[++i]);
         else if (!strcmp(argv[i], "--split-bits") && i + 1 < argc) split_bits = atof(argv[++i]);
+        else if (!strcmp(argv[i], "--block") && i + 1 < argc) block_threads = atoi(argv[++i]);
+        else if (!strcmp(argv[i], "--grid") && i + 1 < argc) grid_mult = atoi(argv[++i]);
         else if (strlen(argv[i]) == 64) target_hex = argv[i];
     }
 
@@ -601,8 +606,8 @@ int main(int argc, char **argv) {
     cudaMemset(d_found, 0, sizeof(int));
     cudaMemset(d_found_str, 0, 256);
 
-    int blocks = prop.multiProcessorCount * 8;
-    int threads = 128;
+    int blocks = prop.multiProcessorCount * grid_mult;
+    int threads = block_threads;
 #else
     printf("Execution device: OpenMP CPU\n\n");
 #endif
